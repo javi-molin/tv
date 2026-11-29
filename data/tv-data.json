@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:47:51.068010-03:00",
+  "updated_at": "2026-11-29T17:24:13.661400-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -8,7 +8,7 @@
     {
       "channel": "Canal 13",
       "title": "Socios por el Mundo",
-      "time": "00:30",
+      "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -49,15 +49,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por Chile",
+      "title": "Vale Todo",
       "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
-      "time": "02:00",
+      "title": "Socios por Chile",
+      "time": "02:05",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -197,14 +197,14 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece a la Hora",
-      "time": "10:30",
+      "time": "11:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Mesa Central",
-      "time": "12:30",
+      "title": "Paris Parade 2026",
+      "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -238,8 +238,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: \"Moonfall\"",
-      "time": "16:50",
+      "title": "Domingo de Películas: \"Yo, robot\"",
+      "time": "16:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -252,14 +252,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Alfombra Roja",
-      "time": "19:00",
+      "title": "Domingo de Películas: \"Imparable\"",
+      "time": "18:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: \"Kong\"",
+      "title": "Alfombra Roja",
       "time": "19:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1568,6 +1568,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "02:02",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Javiera Contador se estaba enfrentando al Flaco en un duelo de canciones, pero este último no se...",
       "time": "02:25",
       "source_url": "https://www.tvn.cl/",
@@ -1726,7 +1733,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 21,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
