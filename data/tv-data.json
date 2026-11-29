@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:40:18.534994-03:00",
+  "updated_at": "2026-11-28T23:58:33.062641-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1638,6 +1638,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Javiera Contador se estaba enfrentando al Flaco en un duelo de canciones, pero este último no se...",
+      "time": "02:25",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Los berries son los protagonistas, donde los nervios y la tensión se apoderan de los participantes...",
       "time": "02:30",
       "source_url": "https://www.tvn.cl/",
@@ -1654,6 +1661,20 @@
       "channel": "TVN",
       "title": "La versión rubia de Yuhui compartió en el programa y fue bien recibida por los yuflancitos del...",
       "time": "02:53",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "03:14",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Disfruta del capítulo de ¡Ahora Caigo! Prime y de la competencia de los famosos por llevarse un gran...",
+      "time": "03:50",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1782,7 +1803,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 19,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
