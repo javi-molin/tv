@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:51:10.853801-03:00",
+  "updated_at": "2026-12-02T13:43:32.133726-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -9,13 +9,6 @@
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "00:25",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -36,6 +29,13 @@
     {
       "channel": "Canal 13",
       "title": "Vértigo",
+      "time": "01:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Vértigo Extremo",
       "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -77,20 +77,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "El Clan",
-      "time": "02:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Vale Todo",
-      "time": "02:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Only Comparini",
       "time": "02:45",
       "source_url": "https://www.13.cl/programacion",
@@ -126,7 +112,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Vale Todo",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -154,7 +140,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Martes 1 de Diciembre",
+      "title": "Lunes 7 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1659,57 +1645,78 @@
     },
     {
       "channel": "TVN",
-      "title": "Anoche vivimos una jornada de eliminación y Yuhui y Fran Medina entregaron sus impresiones sobre la...",
-      "time": "01:46",
+      "title": "Ver ahora",
+      "time": "01:18",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "¡Una preparación que superó las expectativas! Ignacia sorprendió al jurado de MasterChef con su...",
-      "time": "02:25",
+      "title": "Con su característico sentido del humor, Santo presentó sus macarrones bajo el curioso nombre de...",
+      "time": "02:08",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "En un nuevo desafío de MasterChef, Giannina presentó su plato ante el exigente jurado. Sin embargo,...",
+      "title": "Don Jona e Ignacia son premiados como la mejor dupla de la primera prueba, y pasan a competir en la...",
+      "time": "02:35",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Los nervios se apoderan de los participantes a medida que avanza el desafío de macarrones. Con el...",
       "time": "02:38",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Emociones completamente opuestas marcaron las evaluaciones de Santo y Rosita. Mientras él logró...",
+      "title": "Destacamos en TVN",
+      "time": "02:40",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Cucho Cubillos nos presentó una rica receta para preparar porotos granados para aprovechar la...",
+      "time": "02:42",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En la primera vez que trabajan juntos en las cocinas, la pareja conquistó por completo al jurado,...",
       "time": "03:06",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Fefa vivió un amargo momento tras presentar un plato que no estuvo a la altura de las exigencias del...",
-      "time": "03:34",
+      "title": "¡Entre decepciones y risas! Regina no logró conquistar a los chefs con su preparación de macarrones,...",
+      "time": "03:23",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Lunes 30 de noviembre de 2026",
-      "time": "03:46",
+      "title": "El chef ejecutivo Néstor Tobar presentó uno de los platos insignia de la cadena para poner a prueba...",
+      "time": "03:33",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "¡La tensión se apodera de las cocinas de MasterChef! Los participantes nominados deberán enfrentarse...",
-      "time": "04:35",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 1 de diciembre, donde...",
+      "time": "04:13",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "\"No pares de cocinar\": Conoce a la nueva eliminada de MasterChef",
-      "time": "05:09",
+      "title": "Un recorrido del jurado por las estaciones bastó para pillar fallas en las instrucciones y poner en...",
+      "time": "04:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1722,15 +1729,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Cultura",
-      "time": "05:37",
+      "title": "La complicidad mostrada por ambas aspirantes durante el cocinado en parejas se vio reflejada frente...",
+      "time": "05:34",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Los conductores del programa estarán presentes en la gala y nos contaron los detalles de su...",
-      "time": "05:38",
+      "title": "Cultura",
+      "time": "05:37",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1757,6 +1764,13 @@
     },
     {
       "channel": "TVN",
+      "title": "El sujeto tiene antecedentes relacionados de robo con intimidación y violencia e incluso fue...",
+      "time": "06:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
       "time": "06:32",
       "source_url": "https://www.tvn.cl/",
@@ -1764,15 +1778,29 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este lunes 30 de noviembre, donde...",
-      "time": "08:31",
+      "title": "¡La tensión se apoderó de las cocinas de MasterChef! En los últimos minutos de preparación, Regina...",
+      "time": "07:14",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Conversamos con Laura Romaniello quien acusó que Yamilet Navarro utilizaba su nombre y denunció...",
-      "time": "16:39",
+      "title": "El conductor del matinal no pudo aguantar las risas al ver la reacción del sujeto al enfrentarse al...",
+      "time": "11:48",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En medio de una discusión, Meltem revela una inesperada noticia y que deja sin palabras a Zeynep y...",
+      "time": "12:54",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El hecho ocurrió mientras el único detenido era trasladado desde Lampa al Centro de Justicia de...",
+      "time": "15:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     }
@@ -1796,14 +1824,14 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 57,
+      "items_found": 55,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 19,
+      "items_found": 25,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
