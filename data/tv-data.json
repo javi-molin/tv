@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:43:32.133726-03:00",
+  "updated_at": "2026-12-03T15:44:48.735370-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -9,6 +9,13 @@
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "00:25",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Biografías",
+      "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -42,22 +49,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
-      "time": "01:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "El Clan",
       "time": "01:40",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Vale Todo",
-      "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -72,6 +65,20 @@
       "channel": "Canal 13",
       "title": "¡Qué dice Chile! Prime",
       "time": "02:05",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "El Clan",
+      "time": "02:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Noche",
+      "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -99,13 +106,6 @@
     {
       "channel": "Canal 13",
       "title": "Alfombra Roja (Lo Mejor)",
-      "time": "04:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Milf",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -147,7 +147,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Miércoles 2 de Diciembre",
+      "title": "Martes 8 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -288,7 +288,7 @@
     {
       "channel": "Canal 13",
       "title": "Vale Todo",
-      "time": "16:00",
+      "time": "16:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -301,15 +301,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
-      "time": "17:00",
+      "title": "Sábado de Películas: \"La última canción\"",
+      "time": "17:05",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: \"La última canción\"",
-      "time": "17:05",
+      "title": "Tres Gracias",
+      "time": "17:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1645,8 +1645,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "01:18",
+      "title": "¡La tensión se apoderó de las cocinas de MasterChef! En los últimos minutos de preparación, Regina...",
+      "time": "01:51",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1659,8 +1659,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Don Jona e Ignacia son premiados como la mejor dupla de la primera prueba, y pasan a competir en la...",
-      "time": "02:35",
+      "title": "La Botota visitó El Medio Día y nos contó sobre los difíciles momentos que ha enfrentado en su vida...",
+      "time": "02:22",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1673,14 +1673,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "02:40",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Cucho Cubillos nos presentó una rica receta para preparar porotos granados para aprovechar la...",
+      "title": "Tras arrasar con su plato, la dupla celebró entre gritos y emoción su viaje a Ecuador, mientras que...",
       "time": "02:42",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1701,14 +1694,7 @@
     },
     {
       "channel": "TVN",
-      "title": "El chef ejecutivo Néstor Tobar presentó uno de los platos insignia de la cadena para poner a prueba...",
-      "time": "03:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 1 de diciembre, donde...",
+      "title": "El conductor del react nos demostró uno de sus mejores talentos y nos cantó una misteriosa canción,...",
       "time": "04:13",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1717,6 +1703,13 @@
       "channel": "TVN",
       "title": "Un recorrido del jurado por las estaciones bastó para pillar fallas en las instrucciones y poner en...",
       "time": "04:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 2 de diciembre, donde...",
+      "time": "04:38",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1743,6 +1736,13 @@
     },
     {
       "channel": "TVN",
+      "title": "La Tía Yoli le leyó las cartas a Daniel Fuenzalida y le dijo cómo le irá en el amor y en los Copihue...",
+      "time": "05:54",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
       "time": "06:02",
       "source_url": "https://www.tvn.cl/",
@@ -1757,15 +1757,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
-      "time": "06:15",
+      "title": "Un total de 68 comunas se encuentran en alerta por riesgo de incendios forestales, en medio de las...",
+      "time": "06:11",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El sujeto tiene antecedentes relacionados de robo con intimidación y violencia e incluso fue...",
-      "time": "06:29",
+      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
+      "time": "06:15",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1778,29 +1778,22 @@
     },
     {
       "channel": "TVN",
-      "title": "¡La tensión se apoderó de las cocinas de MasterChef! En los últimos minutos de preparación, Regina...",
-      "time": "07:14",
+      "title": "Este jueves en El Medio Día visitamos la nueva casa de la Tía Yoli y aprovechamos de preguntarle...",
+      "time": "14:34",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El conductor del matinal no pudo aguantar las risas al ver la reacción del sujeto al enfrentarse al...",
-      "time": "11:48",
+      "title": "El comandante Víctor Yantén está a cargo de la Estación Polar Glaciar Unión, ubicada en la...",
+      "time": "16:07",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "En medio de una discusión, Meltem revela una inesperada noticia y que deja sin palabras a Zeynep y...",
-      "time": "12:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El hecho ocurrió mientras el único detenido era trasladado desde Lampa al Centro de Justicia de...",
-      "time": "15:25",
+      "title": "La actriz chilena Pin Montané será parte de la segunda temporada de Menem, la serie de Prime Video...",
+      "time": "21:30",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     }
@@ -1831,7 +1824,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 25,
+      "items_found": 24,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
