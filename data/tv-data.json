@@ -1,17 +1,10 @@
 {
-  "updated_at": "2026-12-05T21:53:34.032459-03:00",
+  "updated_at": "2026-12-06T05:44:06.414733-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
-  "schedule_status": "ok",
+  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
+  "schedule_status": "partial",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
-    {
-      "channel": "Canal 13",
-      "title": "Lugares que Hablan",
-      "time": "00:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
     {
       "channel": "Canal 13",
       "title": "Biografías",
@@ -22,6 +15,13 @@
     {
       "channel": "Canal 13",
       "title": "Socios por el Mundo",
+      "time": "00:35",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "¡Qué Dice Chile! Prime",
       "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -49,13 +49,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "01:40",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Vale Todo",
       "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
@@ -70,6 +63,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "¡Qué dice Chile! Prime",
+      "time": "02:05",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "El Clan",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
@@ -77,15 +77,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Vale Todo",
       "time": "02:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Only Comparini",
-      "time": "02:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -98,21 +91,21 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Copa Culinaria",
-      "time": "03:40",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Noche 13: ¡Qué Dice el Público!",
-      "time": "03:45",
+      "title": "Alfombra Roja (Lo Mejor)",
+      "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
       "title": "Milf",
+      "time": "04:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Noche",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -161,15 +154,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece AM",
-      "time": "06:00",
+      "title": "Viernes 11 de Diciembre",
+      "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado 5 de Diciembre",
-      "time": "06:35",
+      "title": "Teletrece AM",
+      "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -203,13 +196,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Travesia 13C: El Crucero",
-      "time": "08:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Santa Misa",
       "time": "09:00",
       "source_url": "https://www.13.cl/programacion",
@@ -231,13 +217,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 Finde",
-      "time": "13:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tu Día",
       "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
@@ -246,21 +225,7 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "14:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Copa Culinaria",
-      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -294,13 +259,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: \"Hachiko\"",
-      "time": "16:55",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "17:20",
       "source_url": "https://www.13.cl/programacion",
@@ -322,13 +280,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: \"Mi abuelo es un peligro\"",
-      "time": "19:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
@@ -338,20 +289,6 @@
       "channel": "Canal 13",
       "title": "¡Qué Dice Chile!",
       "time": "21:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Central",
-      "time": "22:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo",
-      "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1642,251 +1579,6 @@
       "time": "23:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras ser reconocida como Mejor Animadora en los Copihues de Oro 2026, Karen Doggenweiler recibió las...",
-      "time": "00:30",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Lo que comenzó como una parada para desayunar en Pronto Copec terminó siendo una experiencia llena...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Leo Rey se quedó con el título de Rey Pop en los Copihue de Oro 2026, protagonizando uno de los...",
-      "time": "01:04",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La jurado de MasterChef Chile desfiló por la alfombra roja de los Copihue de Oro junto a su esposo,...",
-      "time": "01:16",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La periodista del canal Chilevisión se llevó el premio a Reina Pop, votado por el público, y...",
-      "time": "01:20",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¡La tensión se apoderó de las cocinas de MasterChef! En los últimos minutos de preparación, Regina...",
-      "time": "01:51",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los Copihues de Oro dedicaron un especial homenaje a Delfina Guzmán, reconociendo su destacada...",
-      "time": "01:55",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Teorema y Destello se enfrentan en una nueva batalla de FMS Chile 2026, donde las rimas, el ingenio...",
-      "time": "02:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Marlen Olivari fue homenajeada como la gran musa de los Copihue de Oro 2026. Tras 148 portadas en La...",
-      "time": "02:19",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras arrasar con su plato, la dupla celebró entre gritos y emoción su viaje a Ecuador, mientras que...",
-      "time": "02:42",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¡Leo Rey lo hizo otra vez! En plena presentación en los Copihues de Oro 2026, el cantante sorprendió...",
-      "time": "02:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¡Las rimas y la emoción se tomaron el escenario! Kayser y Teorema protagonizaron una gran batalla...",
-      "time": "02:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Las principales figuras de la televisión, la música, el entretenimiento y las plataformas digitales...",
-      "time": "03:19",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La modelo y cantante chilena deslumbró con un vestido negro y brillante en esta noche de celebración...",
-      "time": "03:20",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los tres exponentes nacionales buscarán conquistar el primer Mundial de freestyle por selecciones,...",
-      "time": "03:21",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Con todo su estilo y carisma, Yuhui y Fran Medina protagonizaron su paso por la alfombra roja de los...",
-      "time": "03:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Dejando atrás las chaquetas de cocina para lucirse en la gran gala del espectáculo nacional, los...",
-      "time": "04:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El conductor del react nos demostró uno de sus mejores talentos y nos cantó una misteriosa canción,...",
-      "time": "04:13",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Luego de presenciar la tensa evaluación de Franchesca, quien no logró conquistar al jurado con su...",
-      "time": "04:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los principales rostros del espectáculo y nominados lucieron sus mejores looks en su paso por la...",
-      "time": "04:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La decisión llegó después de una jornada marcada por el buen nivel de los aspirantes, quienes...",
-      "time": "04:38",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La cantante desfiló por la alfombra roja con un vestido negro con brillo, definiendo su silueta con...",
-      "time": "04:40",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La querida animadora de MasterChef acaparó todas las miradas a su llegada a la gran gala del...",
-      "time": "05:05",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "05:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante entregó su mejor versión con \"El último primer abrazo\", preparación que le valió los...",
-      "time": "05:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
-      "time": "05:24",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Simón Oliveros conoce cómo se separan los residuos en Pronto Copec",
-      "time": "05:37",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
-      "time": "06:02",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
-      "time": "06:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
-      "time": "06:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
-      "time": "06:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 3 de diciembre, donde...",
-      "time": "09:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Las rimas encendieron el escenario! Fusok y Animus protagonizaron un enfrentamiento cargado de...",
-      "time": "14:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Vuelve a disfrutar del react de FMS Chile 2026 junto a El Barto y Skadi, quienes analizaron cada...",
-      "time": "16:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
     }
   ],
   "channel_status": [
@@ -1908,15 +1600,15 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 54,
+      "items_found": 45,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
-      "status": "ok",
+      "status": "no_schedule_found",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 35,
-      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
+      "items_found": 0,
+      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
     }
   ]
 }
