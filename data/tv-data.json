@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:41:14.393721-03:00",
+  "updated_at": "2026-12-09T15:49:17.534815-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1645,64 +1645,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Chancaquín, Entelín, Rayfi y hasta el Dr Simi se hicieron presentes en la alfombra roja en esta...",
-      "time": "01:04",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La jurado de MasterChef Chile desfiló por la alfombra roja de los Copihue de Oro junto a su esposo,...",
-      "time": "01:16",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacados MasterChef",
+      "title": "Demostrando un gran avance con su plato \"Patricio José María\", el concursante dejó atrás las fallas...",
       "time": "01:32",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Revelan la identidad de los hermanos sospechosos por muerte de joven universitario",
-      "time": "01:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los Copihues de Oro dedicaron un especial homenaje a Delfina Guzmán, reconociendo su destacada...",
-      "time": "01:55",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este feriado revivimos la conversación que Daniel Fuenzalida tuvo con doctor Sans Segarra sobre...",
-      "time": "02:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Teorema y Destello se enfrentan en una nueva batalla de FMS Chile 2026, donde las rimas, el ingenio...",
-      "time": "02:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Leo Rey se quedó con el título de Rey Pop en los Copihue de Oro 2026, protagonizando uno de los...",
-      "time": "02:19",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¡Las rimas y la emoción se tomaron el escenario! Kayser y Teorema protagonizaron una gran batalla...",
-      "time": "02:54",
+      "title": "A pesar de recibir algunas observaciones, la participante sorprendió a los chefs con una preparación...",
+      "time": "01:48",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1715,64 +1666,36 @@
     },
     {
       "channel": "TVN",
+      "title": "El conductor del programa utilizó la expresión y provocó la sorpresa de Fran Medina quien le siguió...",
+      "time": "03:18",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El evento más grande de la historia de la rima improvisada se celebrará del 4 al 12 de diciembre en...",
+      "time": "03:46",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 8 de diciembre, donde...",
-      "time": "03:47",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Camilo y Johnny Ñanco Pérez mantenían una orden de detención vigente por su presunta participación...",
-      "time": "03:59",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
       "time": "04:15",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Luego de presenciar la tensa evaluación de Franchesca, quien no logró conquistar al jurado con su...",
-      "time": "04:29",
+      "title": "Tras evaluar el último plato de la ronda, donde Fernanda brilló y conquistó al jurado con su...",
+      "time": "04:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Un emotivo momento se vivió durante el Copihue de Oro 2026 con el Premio a la Trayectoria al creador...",
-      "time": "04:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La decisión llegó después de una jornada marcada por el buen nivel de los aspirantes, quienes...",
-      "time": "04:38",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La cantante desfiló por la alfombra roja con un vestido negro con brillo, definiendo su silueta con...",
-      "time": "04:40",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los principales rostros del espectáculo y nominados lucieron sus mejores looks en su paso por la...",
-      "time": "05:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante entregó su mejor versión con \"El último primer abrazo\", preparación que le valió los...",
-      "time": "05:09",
+      "title": "Ver ahora",
+      "time": "04:28",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1799,13 +1722,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Su caldillo de congrio, dedicado a su papá, no convence al jurado: \"Ni siquiera tiene sabor a mar\",...",
-      "time": "06:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
       "time": "06:09",
       "source_url": "https://www.tvn.cl/",
@@ -1820,13 +1736,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Este martes viviremos la competencia que definirá el regreso de uno de los aspirantes que fue...",
-      "time": "06:21",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
       "time": "06:32",
       "source_url": "https://www.tvn.cl/",
@@ -1834,57 +1743,71 @@
     },
     {
       "channel": "TVN",
-      "title": "Demostrando un gran avance con su plato \"Patricio José María\", el concursante dejó atrás las fallas...",
+      "title": "Ver ahora",
+      "time": "07:14",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Tras probar todos los platos del segundo grupo, el jurado enfrentó una reñida deliberación y...",
       "time": "07:26",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
+      "title": "En el react de \"MasterChef Chile\" revisamos algunas imágenes de las vacaciones de Yuhui junto a su...",
       "time": "07:44",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
+      "title": "Actualidad y Tendencias",
+      "time": "08:05",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Video: Carabineros balea a chofer de un bus RED tras intentar atropellarlos",
       "time": "08:23",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Kika Silva se sumó a Nattida, Don Jona y Santo en un nuevo desafío culinario de MasterChef. El...",
-      "time": "09:32",
+      "title": "A horas de la detención de los hermanos Ñanco Pérez se han ido conociendo los movimientos que...",
+      "time": "09:12",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Las rimas encendieron el escenario! Fusok y Animus protagonizaron un enfrentamiento cargado de...",
-      "time": "14:15",
+      "title": "Exclusivo BDAT: Las imágenes de la detención de los hermanos Ñanco Pérez en Argentina",
+      "time": "12:34",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Vuelve a disfrutar del react de FMS Chile 2026 junto a El Barto y Skadi, quienes analizaron cada...",
-      "time": "16:00",
+      "title": "El \"Buenos Días a Todos\" reveló una serie de inéditos registros sobre la captura de los sospechosos...",
+      "time": "13:20",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Surfestival Rapa Nui vivió una jornada histórica en Haŋa Vare Vare, con la primera presentación de...",
+      "title": "Leo Castillo llegó hasta el barrio San Diego para presentarnos los secretos del templo y de las...",
+      "time": "13:42",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
       "time": "16:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Kaiser, El Menor y Teorema cerraron la noche invictos y aseguraron su paso a los octavos de final,...",
-      "time": "18:39",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     }
@@ -1915,7 +1838,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 37,
+      "items_found": 26,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
