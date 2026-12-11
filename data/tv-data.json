@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T05:11:53.938085-03:00",
+  "updated_at": "2026-12-10T22:55:44.982838-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
-  "schedule_status": "ok",
+  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
+  "schedule_status": "partial",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "El Tiempo",
+      "title": "Vértigo",
       "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -385,13 +385,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Vértigo",
-      "time": "22:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "El Tiempo",
       "time": "22:40",
       "source_url": "https://www.13.cl/programacion",
@@ -490,8 +483,8 @@
     },
     {
       "channel": "Mega",
-      "title": "Volverías con tu ex? 2 - Lo mejor",
-      "time": "00:00",
+      "title": "Atrapados, 133",
+      "time": "00:15",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -518,6 +511,13 @@
     },
     {
       "channel": "Mega",
+      "title": "La Cabaña",
+      "time": "00:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "La Hora de Jugar Trasnoche",
       "time": "00:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -532,13 +532,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Travel App",
-      "time": "00:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Volverías con tu ex? 2 - Lo mejor",
       "time": "00:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -546,7 +539,14 @@
     },
     {
       "channel": "Mega",
-      "title": "La Cabaña",
+      "title": "Dale Color",
+      "time": "01:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Dale Play",
       "time": "01:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -568,6 +568,13 @@
     {
       "channel": "Mega",
       "title": "Selección Internacional",
+      "time": "01:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Travel App",
       "time": "01:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -609,13 +616,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Viajar x Menos",
-      "time": "01:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Genios de la carne",
       "time": "02:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -651,13 +651,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Dale Play",
-      "time": "02:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "De Paseo",
       "time": "02:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -681,6 +674,20 @@
       "channel": "Mega",
       "title": "Viajar x Menos",
       "time": "02:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Meganoticias Ahora - Noche",
+      "time": "02:45",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Familia por el Mundo",
+      "time": "03:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -735,13 +742,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Familia por el Mundo",
-      "time": "03:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Rápidos y Sabrosos",
       "time": "03:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -763,6 +763,13 @@
     },
     {
       "channel": "Mega",
+      "title": "Travel App",
+      "time": "03:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Meganoticias Ahora - Noche",
       "time": "04:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -777,7 +784,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Travel App",
+      "title": "Recorri2 Go",
       "time": "04:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -813,13 +820,6 @@
     {
       "channel": "Mega",
       "title": "Nuestras fiestas",
-      "time": "04:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Recorri2 Go",
       "time": "04:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -896,7 +896,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Disfruta la Ruta",
+      "title": "Plan V",
       "time": "06:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1050,13 +1050,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Fútbol: Chile vs México",
-      "time": "11:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Viajando Ando",
       "time": "11:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1141,13 +1134,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Carmen Gloria Fuerte & Claro",
-      "time": "13:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Tesoros de mi barrio",
       "time": "13:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1197,13 +1183,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Dale Color",
-      "time": "14:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Mi Humano y yo",
       "time": "14:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1213,6 +1192,13 @@
       "channel": "Mega",
       "title": "Mi Humano y yo",
       "time": "14:50",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "A orillas del río",
+      "time": "15:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1267,13 +1253,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Viajando Ando",
-      "time": "15:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Carmen Gloria Fuerte & Claro",
       "time": "15:45",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1282,13 +1261,6 @@
     {
       "channel": "Mega",
       "title": "Agua Viva",
-      "time": "16:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Copec Rally Mobil",
       "time": "16:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1323,6 +1295,20 @@
     },
     {
       "channel": "Mega",
+      "title": "Secretos Urbanos",
+      "time": "16:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Travel App",
+      "time": "16:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Viajando Ando",
       "time": "16:15",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1337,7 +1323,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Travel App",
+      "title": "Tesoros de mi barrio",
       "time": "16:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1463,14 +1449,14 @@
     },
     {
       "channel": "Mega",
-      "title": "Familia por el Mundo",
+      "title": "Disfruta la Ruta",
       "time": "19:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
     {
       "channel": "Mega",
-      "title": "Megatiempo",
+      "title": "Familia por el Mundo",
       "time": "19:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1486,13 +1472,6 @@
       "channel": "Mega",
       "title": "Viajando Ando",
       "time": "19:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Fútbol amistoso internacional: Colombia vs Chile",
-      "time": "19:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1589,14 +1568,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Lo mejor de Viña 2026",
-      "time": "22:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Volverías con tu Ex? 2",
+      "title": "Volverías con tu ex? 2 - Lo mejor",
       "time": "22:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1631,22 +1603,15 @@
     },
     {
       "channel": "Mega",
+      "title": "Volverías con tu Ex? 2",
+      "time": "22:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Dale Play",
       "time": "22:45",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Atrapados, 133",
-      "time": "23:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Dale Play",
-      "time": "23:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1658,206 +1623,10 @@
       "summary": ""
     },
     {
-      "channel": "TVN",
-      "title": "Es tiempo de volver y Jana junto a Manuel deciden compartir su historia de amor en una carta anónima...",
-      "time": "00:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Lo que comenzó como una parada para desayunar en Pronto Copec terminó siendo una experiencia llena...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Demostrando un gran avance con su plato \"Patricio José María\", el concursante dejó atrás las fallas...",
-      "time": "01:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "A pesar de recibir algunas observaciones, la participante sorprendió a los chefs con una preparación...",
-      "time": "01:48",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En plena prueba, la participante conversó con la chef Fernanda sobre los errores en el punto del...",
-      "time": "03:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Pronóstico del tiempo: Jueves 10 de diciembre de 2026 | TV Tiempo",
-      "time": "03:14",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El conductor del programa utilizó la expresión y provocó la sorpresa de Fran Medina quien le siguió...",
-      "time": "03:18",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El evento más grande de la historia de la rima improvisada se celebrará del 4 al 12 de diciembre en...",
-      "time": "03:46",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Valentina, Fernanda, Patricio y Alicia recuperaron sus delantales blancos tras convencer al jurado...",
-      "time": "04:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras evaluar el último plato de la ronda, donde Fernanda brilló y conquistó al jurado con su...",
-      "time": "04:17",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "04:28",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
-      "time": "05:24",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Simón Oliveros conoce cómo se separan los residuos en Pronto Copec",
-      "time": "05:37",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
-      "time": "06:02",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "06:05",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
-      "time": "06:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
-      "time": "06:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
-      "time": "06:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "07:14",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras probar todos los platos del segundo grupo, el jurado enfrentó una reñida deliberación y...",
-      "time": "07:26",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En el react de \"MasterChef Chile\" revisamos algunas imágenes de las vacaciones de Yuhui junto a su...",
-      "time": "07:44",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Video: Presidente Kast realiza tercer cambio de gabinete",
-      "time": "08:05",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "A horas de la detención de los hermanos Ñanco Pérez se han ido conociendo los movimientos que...",
-      "time": "09:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Todo Sucupira busca a Regina quien se perdió junto a Diógenes durante una excursión de lepidópteras...",
-      "time": "12:34",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El \"Buenos Días a Todos\" reveló una serie de inéditos registros sobre la captura de los sospechosos...",
-      "time": "13:20",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Leo Castillo llegó hasta el barrio San Diego para presentarnos los secretos del templo y de las...",
-      "time": "13:42",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
-      "time": "16:29",
-      "source_url": "https://www.tvn.cl/",
+      "channel": "Mega",
+      "title": "Atrevidas",
+      "time": "23:30",
+      "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     }
   ],
@@ -1866,7 +1635,7 @@
       "channel": "Mega",
       "status": "ok",
       "source_url": "https://www.mega.cl/programacion/",
-      "items_found": 168,
+      "items_found": 165,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
@@ -1880,15 +1649,15 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 56,
+      "items_found": 55,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
-      "status": "ok",
+      "status": "no_schedule_found",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 29,
-      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
+      "items_found": 0,
+      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
     }
   ]
 }
