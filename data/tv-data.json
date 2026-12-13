@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:23:44.241017-03:00",
+  "updated_at": "2026-12-12T22:29:25.599756-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1624,7 +1624,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
+      "title": "Disfruta del capítulo de ¡Ahora Caigo! Prime y de la competencia de los famosos por llevarse un gran...",
       "time": "00:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1682,13 +1682,6 @@
       "channel": "TVN",
       "title": "Al probar la preparación de Rosita, el juez recordó de inmediato un sabor de su niñez que le trajo...",
       "time": "02:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Este sábado 12 de diciembre , desde las 21:30 horas, sigue la final y apoya al equipo chileno a...",
-      "time": "03:38",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1785,22 +1778,8 @@
     },
     {
       "channel": "TVN",
-      "title": "El registro deja al descubierto la manera de actuar de los detenidos por la muerte de Maximiliano...",
-      "time": "12:49",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
       "time": "16:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La visita de la prometida de Sinan deja muy inquieta a Zeynep. Mientras tanto, el policía quiere...",
-      "time": "18:51",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     }
@@ -1831,7 +1810,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 26,
+      "items_found": 23,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
