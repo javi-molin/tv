@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:19:15.445809-03:00",
+  "updated_at": "2026-12-15T13:59:07.394398-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -21,6 +21,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Socios por el Mundo",
+      "time": "00:35",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "¡Qué Dice Chile! Prime",
       "time": "00:50",
       "source_url": "https://www.13.cl/programacion",
@@ -29,13 +36,6 @@
     {
       "channel": "Canal 13",
       "title": "Vértigo",
-      "time": "01:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Vértigo Extremo",
       "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -51,6 +51,13 @@
       "channel": "Canal 13",
       "title": "El Clan",
       "time": "01:45",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Socios por Chile",
+      "time": "01:55",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -126,7 +133,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vértigo Lo Mejor",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -141,13 +148,6 @@
     {
       "channel": "Canal 13",
       "title": "Jueves 17 de Diciembre",
-      "time": "05:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Lunes 14 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -189,6 +189,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo 20 de Diciembre",
+      "time": "06:35",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Travesia 13C: La Gracia de Viajar",
       "time": "07:10",
       "source_url": "https://www.13.cl/programacion",
@@ -203,8 +210,36 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Travesia 13C: City Tour",
+      "time": "08:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Travesia 13C: El Crucero",
       "time": "08:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Santa Misa",
+      "time": "09:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece a la Hora",
+      "time": "10:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Mesa Central",
+      "time": "12:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -231,6 +266,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Teletrece Tarde",
+      "time": "14:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Copa Culinaria",
       "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
@@ -252,6 +294,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo de Películas: \"Un viaje extraordinario",
+      "time": "16:25",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -261,6 +310,13 @@
       "channel": "Canal 13",
       "title": "Sábado de Películas: \"Amigos por siempre\"",
       "time": "17:05",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Domingo de Películas: \"El sorprendente hombre araña\"",
+      "time": "18:55",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1603,22 +1659,15 @@
     },
     {
       "channel": "TVN",
-      "title": "En la última presentación del desafío, Fernanda y Cynthia se lucieron con una preparación que le...",
-      "time": "01:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Fran encaró a Yuhui por faltar al reunión del equipo del programa y él no tuvo una excusa para...",
-      "time": "01:43",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Destacamos en TVN",
-      "time": "02:23",
+      "time": "02:15",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La intensidad de la prueba de eliminación elevó el nerviosismo al máximo e Ina no pudo con la...",
+      "time": "03:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1638,13 +1687,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este domingo 13 de diciembre, donde...",
-      "time": "04:58",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Ver ahora",
       "time": "05:17",
       "source_url": "https://www.tvn.cl/",
@@ -1654,13 +1696,6 @@
       "channel": "TVN",
       "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
       "time": "05:24",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui nos dio una cátedra de lo que significa el amor en las cocinas y no dudó en demostrarlo a todo...",
-      "time": "05:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1694,6 +1729,13 @@
     },
     {
       "channel": "TVN",
+      "title": "\"Enojo\" y \"decepción\". Con esas palabras describió el chef Yann la preparación de Ariel, quien con...",
+      "time": "06:16",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "La aspirante sorprendió al jurado con una preparación de inspiración oriental y recibió por tercera...",
       "time": "06:25",
       "source_url": "https://www.tvn.cl/",
@@ -1708,6 +1750,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este lunes 14 de diciembre, donde...",
+      "time": "06:53",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Literalmente quedaron con los \"crespos hechos\" cuando funcionarios de la PDI llegaron hasta el local...",
       "time": "08:17",
       "source_url": "https://www.tvn.cl/",
@@ -1715,8 +1764,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Tras la tensa prueba de mollejas, Cata y Pato fueron los primeros en pasar al frente. Mientras Cata...",
-      "time": "10:00",
+      "title": "El participante tuvo un breve paso tras regresar a la competencia y se convirtió en el nuevo...",
+      "time": "09:52",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Patricio presentó un plato que recibió durísimas evaluaciones por parte del jurado y que lo deja con...",
+      "time": "11:28",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1775,7 +1831,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 47,
+      "items_found": 55,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
