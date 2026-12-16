@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:59:07.394398-03:00",
+  "updated_at": "2026-12-16T04:58:24.061386-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -9,13 +9,6 @@
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "00:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -42,14 +35,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "01:45",
+      "title": "Vértigo Extremo",
+      "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "El Clan",
+      "title": "Biografías",
       "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -65,20 +58,6 @@
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
       "time": "02:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Tres Gracias",
-      "time": "02:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Vale Todo",
-      "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -126,7 +105,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -154,7 +133,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Martes 15 de Diciembre",
+      "title": "Lunes 21 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -399,14 +378,14 @@
     },
     {
       "channel": "Chilevisión",
-      "title": "Por primera vez un grupo de famosos nos demostrará que su talento puede llegar a otro nivel. Un imperdible estelar de Chilevisión.",
+      "title": "Traicionada",
       "time": "01:30",
       "source_url": "https://www.chilevision.cl/page/programacion/",
       "summary": ""
     },
     {
       "channel": "Chilevisión",
-      "title": "Únete al Club de la Comedia en Chilevisión y disfruta del regreso del icónico programa que te hará reír.",
+      "title": "Un programa donde la entretención y el espectáculo son protagonistas. Conducido por Eduardo de la Iglesia y Fran García-Huidobro.",
       "time": "01:30",
       "source_url": "https://www.chilevision.cl/page/programacion/",
       "summary": ""
@@ -450,20 +429,6 @@
       "channel": "Chilevisión",
       "title": "Pasapalabra",
       "time": "19:00",
-      "source_url": "https://www.chilevision.cl/page/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Chilevisión",
-      "title": "La Divina Comida",
-      "time": "22:25",
-      "source_url": "https://www.chilevision.cl/page/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Chilevisión",
-      "title": "Un concurso donde las palabras juegan el rol principal y el rosco define al mejor del capítulo. El clásico de la televisión que pone a todos a participar en sus casas.",
-      "time": "22:30",
       "source_url": "https://www.chilevision.cl/page/programacion/",
       "summary": ""
     },
@@ -1659,15 +1624,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "02:15",
+      "title": "Al presentar su plato, el participante tenía preparada espuma de choclo. Sin embargo, al momento de...",
+      "time": "01:46",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "La intensidad de la prueba de eliminación elevó el nerviosismo al máximo e Ina no pudo con la...",
-      "time": "03:29",
+      "title": "Al recibir en su mesón al chef francés junto a Daniela Castro y Alfonso Castro, la participante...",
+      "time": "02:48",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1675,13 +1640,6 @@
       "channel": "TVN",
       "title": "Pronóstico del tiempo: Lunes 14 de diciembre| TV Tiempo",
       "time": "03:42",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Rosita sorprendió al jurado con la impecable presentación y el gran sabor de sus mollejas. En tanto,...",
-      "time": "04:42",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1729,20 +1687,6 @@
     },
     {
       "channel": "TVN",
-      "title": "\"Enojo\" y \"decepción\". Con esas palabras describió el chef Yann la preparación de Ariel, quien con...",
-      "time": "06:16",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante sorprendió al jurado con una preparación de inspiración oriental y recibió por tercera...",
-      "time": "06:25",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
       "time": "06:32",
       "source_url": "https://www.tvn.cl/",
@@ -1750,15 +1694,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este lunes 14 de diciembre, donde...",
+      "title": "Los ganadores de la primera y segunda temporada llegaron al estudio para apoyar a los seis...",
       "time": "06:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Literalmente quedaron con los \"crespos hechos\" cuando funcionarios de la PDI llegaron hasta el local...",
-      "time": "08:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1778,8 +1715,22 @@
     },
     {
       "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "11:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
+      "time": "13:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1796,20 +1747,6 @@
       "time": "16:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Un ex funcionario policial de Concepción utilizó información personal de los detenidos para...",
-      "time": "21:51",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En un nuevo capítulo de Chile Conectado, Simón visitó la Ruta de los Saltos en Pucón, donde vivió...",
-      "time": "23:59",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
     }
   ],
   "channel_status": [
@@ -1824,21 +1761,21 @@
       "channel": "Chilevisión",
       "status": "ok",
       "source_url": "https://www.chilevision.cl/page/programacion/",
-      "items_found": 12,
+      "items_found": 10,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 55,
+      "items_found": 52,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 26,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
