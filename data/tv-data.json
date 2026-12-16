@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:58:24.061386-03:00",
+  "updated_at": "2026-12-16T15:51:17.400672-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1625,7 +1625,21 @@
     {
       "channel": "TVN",
       "title": "Al presentar su plato, el participante tenía preparada espuma de choclo. Sin embargo, al momento de...",
+      "time": "01:30",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El carismático chef Roberto Muñoz visitó el react y junto a Yuhui y Fran Medina cocinaron una...",
       "time": "01:46",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El cocinero entregó sus impresiones sobre los integrantes de \"MasterChef Chile\" y entregó sus...",
+      "time": "02:07",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1633,20 +1647,6 @@
       "channel": "TVN",
       "title": "Al recibir en su mesón al chef francés junto a Daniela Castro y Alfonso Castro, la participante...",
       "time": "02:48",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Pronóstico del tiempo: Lunes 14 de diciembre| TV Tiempo",
-      "time": "03:42",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "05:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1715,14 +1715,14 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
+      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
+      "title": "María Jesús Marcone, Pepe López e Ignacia Sepúlveda protagonizan la nueva comedia romántica de TVN.",
       "time": "11:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
