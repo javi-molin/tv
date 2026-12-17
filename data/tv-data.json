@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:52:11.179044-03:00",
+  "updated_at": "2026-12-17T04:05:52.664937-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -9,6 +9,13 @@
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "00:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Biografías",
+      "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -49,6 +56,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "El Clan",
+      "time": "01:45",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Socios por Chile",
       "time": "01:55",
       "source_url": "https://www.13.cl/programacion",
@@ -56,8 +70,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
-      "time": "02:00",
+      "title": "Teletrece Noche",
+      "time": "02:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Tres Gracias",
+      "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -98,14 +119,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Milf",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -140,7 +161,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Miércoles 16 de Diciembre",
+      "title": "Martes 22 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1646,7 +1667,7 @@
     {
       "channel": "TVN",
       "title": "Destacamos en TVN",
-      "time": "02:23",
+      "time": "02:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1661,6 +1682,13 @@
       "channel": "TVN",
       "title": "Actualidad y Tendencias",
       "time": "03:07",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Las hermanas Lineros le proponen a don Federico un posible candidato para inaugurar el cementerio de...",
+      "time": "03:43",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1729,13 +1757,6 @@
     },
     {
       "channel": "TVN",
-      "title": "María Jesús Marcone, Pepe López e Ignacia Sepúlveda protagonizan la nueva comedia romántica de TVN.",
-      "time": "11:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
       "time": "13:21",
       "source_url": "https://www.tvn.cl/",
@@ -1775,7 +1796,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 52,
+      "items_found": 55,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
