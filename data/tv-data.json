@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:15:06.194397-03:00",
+  "updated_at": "2026-12-17T20:00:24.077328-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1631,6 +1631,20 @@
     },
     {
       "channel": "TVN",
+      "title": "Manuel ya no siente ninguna atracción por Jimena. Ella hace los intentos por seducirlo, pero es...",
+      "time": "00:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "00:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
       "time": "01:01",
       "source_url": "https://www.tvn.cl/",
@@ -1659,8 +1673,15 @@
     },
     {
       "channel": "TVN",
-      "title": "El carismático chef Roberto Muñoz visitó el react y junto a Yuhui y Fran Medina cocinaron una...",
-      "time": "02:04",
+      "title": "La dupla apostó por una creativa propuesta matutina protagonizada por el queso de cabra que se llevó...",
+      "time": "01:39",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El aspirante sacó adelante su ratatouille con sabor agradable, aunque el jurado le pidió más fuerza,...",
+      "time": "01:55",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1673,57 +1694,57 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
+      "title": "Ante la estricta revisión del jurado, que retira el bowl completo si detecta cubos irregulares,...",
       "time": "02:09",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "En medio de la preparación de milanesas, Yuhui quiso sorprender a Fran con un especial baile y...",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
       "time": "02:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "02:21",
+      "title": "Destacamos en TVN",
+      "time": "02:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Críticas parecidas en la prueba del ratatouille llevaron a Ignacia y Norman al delantal negro,...",
-      "time": "02:51",
+      "title": "El programa de TVN estuvo marcada por la visita del destacado chef francés Gaëtan Eonet y un...",
+      "time": "02:38",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Durante su recorrido por las estaciones en el reto de la caja misteriosa, el representante de Quesos...",
+      "title": "Aunque creyó tener bien encaminado el corte de verduras, los chefs cuestionaron todo su plato y...",
+      "time": "03:07",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Una ratatouille perfecta con verduras picadas perfectamente en cubos de 1 cm es la estricta misión...",
       "time": "03:16",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Gran sabor, buena ejecución y solo un pequeño detalle sobre el gratinado del queso Chaussée aux...",
-      "time": "04:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Actualidad y Tendencias",
+      "title": "Era su día libre: ¿Quién es la mujer que murió tras ser impactada por una rueda de camión?",
       "time": "04:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "No te pierdas de la presentación de la Orquesta Sinfónica Nacional de Chile desde el Estadio...",
-      "time": "05:19",
+      "title": "Durante su recorrido por las estaciones en el reto de la caja misteriosa, el representante de Quesos...",
+      "time": "04:33",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1778,13 +1799,6 @@
     },
     {
       "channel": "TVN",
-      "title": "En la mañana de este jueves se confirmó la salida de un nuevo ministro del gobierno del Presidente...",
-      "time": "08:45",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
       "source_url": "https://www.tvn.cl/",
@@ -1806,7 +1820,7 @@
     },
     {
       "channel": "TVN",
-      "title": "La noche de boda de los recién casados se transforma en una pesadilla para Meltem. Ahmet le advierte...",
+      "title": "El delantero chileno habría sostenido conversaciones para volver a chile y jugar por el Romántico...",
       "time": "16:33",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1838,7 +1852,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 26,
+      "items_found": 28,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
