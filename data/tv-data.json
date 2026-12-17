@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:15:30.374114-03:00",
+  "updated_at": "2026-12-17T16:15:06.194397-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -994,8 +994,22 @@
     },
     {
       "channel": "Mega",
+      "title": "Copec Rally Mobil",
+      "time": "09:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Viajar x Menos",
       "time": "09:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Meganoticias Siempre Juntos",
+      "time": "09:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1561,7 +1575,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Coliseo",
+      "title": "Coliseo - Lo Mejor",
       "time": "22:10",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1645,92 +1659,71 @@
     },
     {
       "channel": "TVN",
-      "title": "La dupla apostó por una creativa propuesta matutina protagonizada por el queso de cabra que se llevó...",
-      "time": "01:39",
+      "title": "El carismático chef Roberto Muñoz visitó el react y junto a Yuhui y Fran Medina cocinaron una...",
+      "time": "02:04",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Ante la estricta revisión del jurado, que retira el bowl completo si detecta cubos irregulares,...",
-      "time": "01:55",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Críticas parecidas en la prueba del ratatouille llevaron a Ignacia y Norman al delantal negro,...",
-      "time": "02:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "02:21",
+      "title": "El cocinero tuvo una mala traducción para expresar una idea y generó un divertido momento en el...",
+      "time": "02:07",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
       "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
+      "time": "02:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En medio de la preparación de milanesas, Yuhui quiso sorprender a Fran con un especial baile y...",
       "time": "02:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El aspirante sacó adelante su ratatouille con sabor agradable, aunque el jurado le pidió más fuerza,...",
-      "time": "02:38",
+      "title": "Ver ahora",
+      "time": "02:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El invitado francés eligió a los dos mejores equipos junto a Rosita para disfrutar una comida en su...",
+      "title": "Críticas parecidas en la prueba del ratatouille llevaron a Ignacia y Norman al delantal negro,...",
       "time": "02:51",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Actualidad y Tendencias",
-      "time": "03:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Durante su recorrido por las estaciones en el reto de la caja misteriosa, el representante de Quesos...",
-      "time": "03:07",
+      "time": "03:16",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Las hermanas Lineros le proponen a don Federico un posible candidato para inaugurar el cementerio de...",
-      "time": "03:43",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En una nueva jornada de nominación, los aspirantes pudieron elegir libremente a sus parejas para...",
+      "title": "Gran sabor, buena ejecución y solo un pequeño detalle sobre el gratinado del queso Chaussée aux...",
       "time": "04:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Una ratatouille perfecta con verduras picadas perfectamente en cubos de 1 cm es la estricta misión...",
-      "time": "04:33",
+      "title": "Actualidad y Tendencias",
+      "time": "04:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Aunque creyó tener bien encaminado el corte de verduras, los chefs cuestionaron todo su plato y...",
-      "time": "05:18",
+      "title": "No te pierdas de la presentación de la Orquesta Sinfónica Nacional de Chile desde el Estadio...",
+      "time": "05:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1771,8 +1764,22 @@
     },
     {
       "channel": "TVN",
+      "title": "Nuestro amigo Pedro Engel nos entregó una serie de buenos consejos para tener mayor felicidad en...",
+      "time": "06:15",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
       "time": "06:32",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En la mañana de este jueves se confirmó la salida de un nuevo ministro del gobierno del Presidente...",
+      "time": "08:45",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1796,6 +1803,13 @@
       "time": "16:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La noche de boda de los recién casados se transforma en una pesadilla para Meltem. Ahmet le advierte...",
+      "time": "16:33",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
     }
   ],
   "channel_status": [
@@ -1803,7 +1817,7 @@
       "channel": "Mega",
       "status": "ok",
       "source_url": "https://www.mega.cl/programacion/",
-      "items_found": 165,
+      "items_found": 167,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
