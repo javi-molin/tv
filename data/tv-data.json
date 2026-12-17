@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:05:52.664937-03:00",
+  "updated_at": "2026-12-17T11:15:30.374114-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -70,14 +70,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tres Gracias",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -119,14 +119,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Teletrece Noche",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1645,22 +1645,22 @@
     },
     {
       "channel": "TVN",
-      "title": "Al presentar su plato, el participante tenía preparada espuma de choclo. Sin embargo, al momento de...",
-      "time": "01:30",
+      "title": "La dupla apostó por una creativa propuesta matutina protagonizada por el queso de cabra que se llevó...",
+      "time": "01:39",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El carismático chef Roberto Muñoz visitó el react y junto a Yuhui y Fran Medina cocinaron una...",
-      "time": "01:46",
+      "title": "Ante la estricta revisión del jurado, que retira el bowl completo si detecta cubos irregulares,...",
+      "time": "01:55",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El cocinero entregó sus impresiones sobre los integrantes de \"MasterChef Chile\" y entregó sus...",
-      "time": "02:07",
+      "title": "Críticas parecidas en la prueba del ratatouille llevaron a Ignacia y Norman al delantal negro,...",
+      "time": "02:09",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1673,8 +1673,22 @@
     },
     {
       "channel": "TVN",
-      "title": "Al recibir en su mesón al chef francés junto a Daniela Castro y Alfonso Castro, la participante...",
-      "time": "02:48",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
+      "time": "02:21",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El aspirante sacó adelante su ratatouille con sabor agradable, aunque el jurado le pidió más fuerza,...",
+      "time": "02:38",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El invitado francés eligió a los dos mejores equipos junto a Rosita para disfrutar una comida en su...",
+      "time": "02:51",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1687,8 +1701,36 @@
     },
     {
       "channel": "TVN",
+      "title": "Durante su recorrido por las estaciones en el reto de la caja misteriosa, el representante de Quesos...",
+      "time": "03:07",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Las hermanas Lineros le proponen a don Federico un posible candidato para inaugurar el cementerio de...",
       "time": "03:43",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En una nueva jornada de nominación, los aspirantes pudieron elegir libremente a sus parejas para...",
+      "time": "04:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Una ratatouille perfecta con verduras picadas perfectamente en cubos de 1 cm es la estricta misión...",
+      "time": "04:33",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Aunque creyó tener bien encaminado el corte de verduras, los chefs cuestionaron todo su plato y...",
+      "time": "05:18",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1736,29 +1778,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Los ganadores de la primera y segunda temporada llegaron al estudio para apoyar a los seis...",
-      "time": "06:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El participante tuvo un breve paso tras regresar a la competencia y se convirtió en el nuevo...",
-      "time": "09:52",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 15 de diciembre, donde...",
-      "time": "13:21",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1803,7 +1824,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 23,
+      "items_found": 26,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
