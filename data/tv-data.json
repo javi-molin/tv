@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:51:17.400672-03:00",
+  "updated_at": "2026-12-16T21:52:11.179044-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1645,8 +1645,22 @@
     },
     {
       "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "02:23",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Al recibir en su mesón al chef francés junto a Daniela Castro y Alfonso Castro, la participante...",
       "time": "02:48",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Actualidad y Tendencias",
+      "time": "03:07",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1703,13 +1717,6 @@
       "channel": "TVN",
       "title": "El participante tuvo un breve paso tras regresar a la competencia y se convirtió en el nuevo...",
       "time": "09:52",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Patricio presentó un plato que recibió durísimas evaluaciones por parte del jurado y que lo deja con...",
-      "time": "11:28",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1775,7 +1782,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
+      "items_found": 23,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
