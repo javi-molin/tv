@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:05:39.655340-03:00",
+  "updated_at": "2026-12-18T11:56:56.685585-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1617,7 +1617,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
+      "title": "La Pausa: Vuelve a ver el capítulo de este jueves de \"¿Dónde está mi hija?\"",
       "time": "00:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1761,13 +1761,6 @@
       "time": "16:29",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Marcela Vacarezza y Florencia Araneda: Mira el capítulo de \"Mamá por Siempre, con María Luisa Godoy\"",
-      "time": "16:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
     }
   ],
   "channel_status": [
@@ -1796,7 +1789,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
+      "items_found": 21,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
