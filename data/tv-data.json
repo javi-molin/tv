@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:56:56.685585-03:00",
+  "updated_at": "2026-12-18T16:40:04.254184-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -14,7 +14,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
+      "title": "Siempre hay un chileno",
       "time": "00:35",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -63,7 +63,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
+      "title": "Vértigo",
       "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -483,13 +483,6 @@
     },
     {
       "channel": "Mega",
-      "title": "La Cabaña",
-      "time": "00:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "La Hora de Jugar Trasnoche",
       "time": "00:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -519,6 +512,13 @@
     {
       "channel": "Mega",
       "title": "Dale Play",
+      "time": "01:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "La Cabaña",
       "time": "01:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -602,6 +602,13 @@
     },
     {
       "channel": "Mega",
+      "title": "Picadas con Koke Santana",
+      "time": "02:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Reunión de Superados - Lo Mejor",
       "time": "02:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -609,14 +616,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Superalimentos",
-      "time": "02:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Súper Humanos",
+      "title": "Viajar x Menos",
       "time": "02:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -644,7 +644,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Viajar x Menos",
+      "title": "Superalimentos",
       "time": "02:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -653,20 +653,6 @@
       "channel": "Mega",
       "title": "Meganoticias Ahora - Noche",
       "time": "02:45",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Familia por el Mundo",
-      "time": "03:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Los Carsongs",
-      "time": "03:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -714,6 +700,20 @@
     },
     {
       "channel": "Mega",
+      "title": "Familia por el Mundo",
+      "time": "03:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Los Carsongs",
+      "time": "03:30",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Rápidos y Sabrosos",
       "time": "03:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -735,13 +735,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Travel App",
-      "time": "03:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Meganoticias Ahora - Noche",
       "time": "04:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -756,7 +749,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Recorri2 Go",
+      "title": "Travel App",
       "time": "04:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -812,13 +805,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Picadas con Koke Santana",
-      "time": "05:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Rápidos y Sabrosos",
       "time": "05:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -834,13 +820,6 @@
     {
       "channel": "Mega",
       "title": "Viajando Ando",
-      "time": "05:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "Viajar x Menos",
       "time": "05:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1043,14 +1022,14 @@
     },
     {
       "channel": "Mega",
-      "title": "Agua Viva",
+      "title": "Carmen Gloria Fuerte & Claro",
       "time": "12:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
     {
       "channel": "Mega",
-      "title": "Carmen Gloria Fuerte & Claro",
+      "title": "Del Mar al Paladar",
       "time": "12:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1107,6 +1086,13 @@
     {
       "channel": "Mega",
       "title": "Meganoticias Alerta - Semana",
+      "time": "13:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Plan V",
       "time": "13:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1190,13 +1176,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Agua Viva",
-      "time": "15:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Bajo el mismo Techo",
       "time": "15:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1205,6 +1184,13 @@
     {
       "channel": "Mega",
       "title": "De Paseo",
+      "time": "15:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Del Mar al Paladar",
       "time": "15:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1246,14 +1232,14 @@
     },
     {
       "channel": "Mega",
-      "title": "Agua Viva",
+      "title": "De Paseo",
       "time": "16:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
     {
       "channel": "Mega",
-      "title": "De Paseo",
+      "title": "Del Mar al Paladar",
       "time": "16:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1512,7 +1498,7 @@
     },
     {
       "channel": "Mega",
-      "title": "Agua Viva",
+      "title": "Del Mar al Paladar",
       "time": "21:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1548,6 +1534,13 @@
     {
       "channel": "Mega",
       "title": "Detrás del Muro",
+      "time": "22:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Luz, Magia y Navidad",
       "time": "22:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1617,13 +1610,6 @@
     },
     {
       "channel": "TVN",
-      "title": "La Pausa: Vuelve a ver el capítulo de este jueves de \"¿Dónde está mi hija?\"",
-      "time": "00:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
       "time": "01:01",
       "source_url": "https://www.tvn.cl/",
@@ -1652,29 +1638,29 @@
     },
     {
       "channel": "TVN",
-      "title": "Ante la estricta revisión del jurado, que retira el bowl completo si detecta cubos irregulares,...",
-      "time": "02:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Gracias a un gran trabajo de creatividad y talento, ambos aspirantes presentaron una propuesta...",
-      "time": "02:21",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El programa de TVN estuvo marcada por la visita del destacado chef francés Gaëtan Eonet y un...",
-      "time": "02:38",
+      "title": "La competencia está a un muy alto nivel y no hay indicios por el momento de quién será el próximo...",
+      "time": "01:20",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
       "title": "\"Mis florecitas\" se llama la preparación con que Ariel demostró que quiere seguir en competencia.",
-      "time": "03:00",
+      "time": "01:33",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Cuando el jurado se acercó a su estación para revisar cómo iba avanzando, la aspirante aprovechó el...",
+      "time": "02:12",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "\"Yo los respeto y admiro profundamente, pero aquí no se las doy\", se excusó Fran Medina sobre el...",
+      "time": "02:20",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1729,8 +1715,22 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 17 de diciembre, donde...",
+      "title": "Pese a que maravilló a los jueces con su plato, Norman no pudo superar a sus compañeros y esta vez...",
       "time": "07:06",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Con un noble producto nacional como protagonista absoluto, los seis aspirantes en riesgo deberán...",
+      "time": "09:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "María Luisa Godoy nos adelanta lo que se viene en \"MasterChef Chile\"",
+      "time": "09:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1745,6 +1745,27 @@
       "channel": "TVN",
       "title": "Destacamos en TVN",
       "time": "11:35",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 17 de diciembre, donde...",
+      "time": "11:35",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Con Schalper y Ramírez: Así quedó el nuevo gabinete del Presidente José Antonio Kast",
+      "time": "12:01",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Cambios en Colo Colo: Tres \"cortados\" y cuatro refuerzos en la mira",
+      "time": "13:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1768,7 +1789,7 @@
       "channel": "Mega",
       "status": "ok",
       "source_url": "https://www.mega.cl/programacion/",
-      "items_found": 167,
+      "items_found": 166,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
@@ -1789,7 +1810,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 21,
+      "items_found": 25,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
