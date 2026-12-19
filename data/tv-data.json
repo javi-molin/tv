@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:45:12.648477-03:00",
+  "updated_at": "2026-12-19T18:59:54.988629-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -70,14 +70,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Teletrece Noche",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
+      "title": "Tres Gracias",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -119,14 +119,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1610,7 +1610,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Cambios en Colo Colo: Tres \"cortados\" y cuatro refuerzos en la mira",
+      "title": "Comienzan las despedidas en la U: \"No se le renovará el contrato, estamos muy agradecidos de él\"",
       "time": "00:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1722,7 +1722,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Pese a que maravilló a los jueces con su plato, Norman no pudo superar a sus compañeros y esta vez...",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 17 de diciembre, donde...",
       "time": "07:06",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1743,14 +1743,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "11:35",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 17 de diciembre, donde...",
+      "title": "Destacados MasterChef",
       "time": "11:35",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1796,7 +1789,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 23,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
