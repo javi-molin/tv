@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:35:17.005120-03:00",
+  "updated_at": "2026-12-19T05:30:49.183411-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -28,8 +28,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "¡Qué Dice Chile! Prime",
-      "time": "00:50",
+      "title": "El Tiempo",
+      "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -70,14 +70,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tres Gracias",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -91,8 +91,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "¡Qué dice Chile! Prime",
-      "time": "03:10",
+      "title": "Tres Gracias",
+      "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -119,14 +119,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Teletrece Noche",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -140,8 +140,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Alfombra Roja (Lo Mejor)",
-      "time": "04:20",
+      "title": "Jueves 24 de Diciembre",
+      "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -162,13 +162,6 @@
     {
       "channel": "Canal 13",
       "title": "Miércoles 23 de Diciembre",
-      "time": "05:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Viernes 18 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -358,6 +351,13 @@
     {
       "channel": "Canal 13",
       "title": "El Tiempo",
+      "time": "22:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
       "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
