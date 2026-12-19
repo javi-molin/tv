@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:34:05.691938-03:00",
+  "updated_at": "2026-12-18T23:35:17.005120-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1610,7 +1610,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Este sábado en vivo: Todo lo que debes saber sobre \"Raza de Campeones\" de Guerra de Titanes",
+      "title": "Cambios en Colo Colo: Tres \"cortados\" y cuatro refuerzos en la mira",
       "time": "00:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1654,13 +1654,6 @@
       "channel": "TVN",
       "title": "\"Mis florecitas\" se llama la preparación con que Ariel demostró que quiere seguir en competencia.",
       "time": "01:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "02:00",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1729,7 +1722,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Tras una evaluación muy reñida donde la miel fue protagonista, el participante que había regresado a...",
+      "title": "Pese a que maravilló a los jueces con su plato, Norman no pudo superar a sus compañeros y esta vez...",
       "time": "07:06",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1745,6 +1738,13 @@
       "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "11:35",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
