@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:47:01.233853-03:00",
+  "updated_at": "2026-12-20T03:06:32.453480-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -7,28 +7,28 @@
   "schedule_items": [
     {
       "channel": "Canal 13",
-      "title": "Lugares que Hablan",
-      "time": "00:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Siempre hay un chileno",
-      "time": "00:35",
+      "time": "00:25",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
       "title": "Socios por el Mundo",
-      "time": "00:35",
+      "time": "00:40",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "El Tiempo",
+      "title": "¡Qué Dice Chile! Prime",
+      "time": "00:50",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Siempre Hay un Chileno",
       "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -42,22 +42,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "01:45",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Clan",
-      "time": "01:45",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Socios por Chile",
-      "time": "01:55",
+      "time": "01:45",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Tres Gracias",
+      "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -77,36 +70,22 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
-      "time": "02:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Only Comparini",
-      "time": "02:50",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tres Gracias",
+      "time": "02:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "¡Qué dice Chile! Prime",
+      "time": "03:10",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Noche",
       "time": "03:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Copa Culinaria",
-      "time": "03:45",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "T13 en Vivo",
-      "time": "03:50",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -119,14 +98,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tu Día",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -135,6 +114,13 @@
       "channel": "Canal 13",
       "title": "Vértigo Lo Mejor",
       "time": "04:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Alfombra Roja (Lo Mejor)",
+      "time": "04:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -168,6 +154,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Viernes 25 de Diciembre",
+      "time": "05:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Teletrece AM",
       "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
@@ -175,15 +168,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado 19 de Diciembre",
-      "time": "06:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Domingo 20 de Diciembre",
-      "time": "06:35",
+      "time": "06:40",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -204,13 +190,6 @@
     {
       "channel": "Canal 13",
       "title": "Travesia 13C: City Tour",
-      "time": "08:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Travesia 13C: El Crucero",
       "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -238,13 +217,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 Finde",
-      "time": "13:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tu Día",
       "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
@@ -253,21 +225,7 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "14:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Copa Culinaria",
-      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -287,13 +245,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: \"Un viaje extraordinario",
-      "time": "16:25",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -301,29 +252,29 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Belle",
-      "time": "17:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Domingo de Películas: \"El sorprendente hombre araña\"",
-      "time": "18:55",
+      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
+      "time": "17:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
       "title": "Alfombra Roja",
-      "time": "19:20",
+      "time": "19:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: 101 dálmatas",
-      "time": "19:20",
+      "title": "Domingo de Películas: Búsqueda implacable",
+      "time": "19:10",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Alfombra Roja",
+      "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -338,20 +289,6 @@
       "channel": "Canal 13",
       "title": "¡Qué Dice Chile!",
       "time": "21:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Central",
-      "time": "22:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo",
-      "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1610,13 +1547,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Comienzan las despedidas en la U: \"No se le renovará el contrato, estamos muy agradecidos de él\"",
-      "time": "00:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
       "time": "01:01",
       "source_url": "https://www.tvn.cl/",
@@ -1668,6 +1598,13 @@
       "channel": "TVN",
       "title": "\"Yo los respeto y admiro profundamente, pero aquí no se las doy\", se excusó Fran Medina sobre el...",
       "time": "02:20",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En medio de su viaje a Venezuela: La Roja Sub 20 nomina a Gedeón Díaz",
+      "time": "03:05",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1782,7 +1719,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 53,
+      "items_found": 44,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
