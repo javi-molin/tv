@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:59:54.988629-03:00",
+  "updated_at": "2026-12-19T21:47:01.233853-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -70,14 +70,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Tres Gracias",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Vale Todo",
       "time": "02:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -119,14 +119,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Teletrece Noche",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
+      "title": "Tres Gracias",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
