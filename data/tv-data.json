@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:11:21.924286-03:00",
+  "updated_at": "2026-12-20T17:41:04.098754-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1603,13 +1603,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Revive toda la emoción de \"Raza de Campeones 2026\"",
-      "time": "03:05",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Era su día libre: ¿Quién es la mujer que murió tras ser impactada por una rueda de camión?",
       "time": "04:25",
       "source_url": "https://www.tvn.cl/",
@@ -1726,7 +1719,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
+      "items_found": 21,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
