@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:20:47.189934-03:00",
+  "updated_at": "2026-12-21T03:11:10.935300-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -7,15 +7,15 @@
   "schedule_items": [
     {
       "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
-      "time": "00:25",
+      "title": "Lugares que Hablan",
+      "time": "00:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por el Mundo",
-      "time": "00:40",
+      "title": "Siempre hay un chileno",
+      "time": "00:25",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -42,7 +42,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por Chile",
+      "title": "Biografías",
       "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -77,6 +77,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Only Comparini",
+      "time": "02:50",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "¡Qué dice Chile! Prime",
       "time": "03:10",
       "source_url": "https://www.13.cl/programacion",
@@ -86,6 +93,20 @@
       "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "03:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Copa Culinaria",
+      "time": "03:45",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "T13 en Vivo",
+      "time": "03:50",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -106,13 +127,6 @@
     {
       "channel": "Canal 13",
       "title": "Vale Todo",
-      "time": "04:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Vértigo Lo Mejor",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -168,8 +182,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo 20 de Diciembre",
-      "time": "06:40",
+      "title": "Sábado 26 de Diciembre",
+      "time": "06:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -189,29 +203,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Travesia 13C: City Tour",
+      "title": "Travesia 13C: El Crucero",
       "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Santa Misa",
-      "time": "09:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece a la Hora",
-      "time": "10:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Mesa Central",
-      "time": "12:30",
+      "title": "T13 Finde",
+      "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -225,7 +225,14 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:30",
+      "time": "14:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Copa Culinaria",
+      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -252,8 +259,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
-      "time": "17:15",
+      "title": "Sábado de Películas: Belle",
+      "time": "17:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -266,8 +273,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Búsqueda implacable",
-      "time": "19:10",
+      "title": "Sábado de Películas: 101 dálmatas",
+      "time": "19:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -289,6 +296,20 @@
       "channel": "Canal 13",
       "title": "¡Qué Dice Chile!",
       "time": "21:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
+      "time": "22:10",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "El Tiempo",
+      "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1603,6 +1624,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "03:21",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Era su día libre: ¿Quién es la mujer que murió tras ser impactada por una rueda de camión?",
       "time": "04:25",
       "source_url": "https://www.tvn.cl/",
@@ -1652,7 +1680,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este jueves 17 de diciembre, donde...",
+      "title": "Tras una evaluación muy reñida donde la miel fue protagonista, el participante que había regresado a...",
       "time": "07:06",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1666,6 +1694,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "10:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
       "source_url": "https://www.tvn.cl/",
@@ -1673,8 +1708,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacados MasterChef",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este domingo 20 de diciembre, donde...",
       "time": "11:35",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Chile Conectado: Domingo 20 de diciembre de 2026",
+      "time": "12:10",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1712,14 +1754,14 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 44,
+      "items_found": 47,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 21,
+      "items_found": 24,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
