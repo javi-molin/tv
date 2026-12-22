@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T19:57:49.018952-03:00",
+  "updated_at": "2026-12-22T00:49:25.493286-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
-  "schedule_status": "ok",
+  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
+  "schedule_status": "partial",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
     {
@@ -16,6 +16,13 @@
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
       "time": "00:25",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Socios por el Mundo",
+      "time": "00:40",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -35,14 +42,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Vértigo Extremo",
-      "time": "01:00",
+      "title": "Biografías",
+      "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
+      "title": "Socios por Chile",
       "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -70,13 +77,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
-      "time": "02:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Only Comparini",
       "time": "02:50",
       "source_url": "https://www.13.cl/programacion",
@@ -86,13 +86,6 @@
       "channel": "Canal 13",
       "title": "¡Qué dice Chile! Prime",
       "time": "03:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Noche",
-      "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -119,14 +112,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Tu Día",
+      "title": "Vale Todo",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Vale Todo",
+      "title": "Vértigo Lo Mejor",
       "time": "04:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -141,13 +134,6 @@
     {
       "channel": "Canal 13",
       "title": "Jueves 24 de Diciembre",
-      "time": "05:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Lunes 21 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -189,6 +175,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo 27 de Diciembre",
+      "time": "06:40",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Travesia 13C: La Gracia de Viajar",
       "time": "07:10",
       "source_url": "https://www.13.cl/programacion",
@@ -203,8 +196,36 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Travesia 13C: City Tour",
+      "time": "08:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Travesia 13C: El Crucero",
       "time": "08:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Santa Misa",
+      "time": "09:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece a la Hora",
+      "time": "10:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Mesa Central",
+      "time": "12:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -226,6 +247,13 @@
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
       "time": "14:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Tarde",
+      "time": "14:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -266,8 +294,22 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
+      "time": "17:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Alfombra Roja",
       "time": "19:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Domingo de Películas: Búsqueda implacable",
+      "time": "19:10",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1565,209 +1607,6 @@
       "time": "23:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La presión de los neumáticos, los hábitos de conducción y hasta los trayectos cortos pueden influir...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Lo que comenzó como una parada para desayunar en Pronto Copec terminó siendo una experiencia llena...",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La competencia está a un muy alto nivel y no hay indicios por el momento de quién será el próximo...",
-      "time": "01:20",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "\"Mis florecitas\" se llama la preparación con que Ariel demostró que quiere seguir en competencia.",
-      "time": "01:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Cuando el jurado se acercó a su estación para revisar cómo iba avanzando, la aspirante aprovechó el...",
-      "time": "02:12",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "\"Yo los respeto y admiro profundamente, pero aquí no se las doy\", se excusó Fran Medina sobre el...",
-      "time": "02:20",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "\"El río ya es un peligro\": ¿Qué medidas debemos tomar ante el grave daño ambiental del Mapocho?",
-      "time": "02:48",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "03:02",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "03:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
-      "time": "05:24",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Simón Oliveros conoce cómo se separan los residuos en Pronto Copec",
-      "time": "05:37",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
-      "time": "06:02",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
-      "time": "06:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
-      "time": "06:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
-      "time": "06:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Expertos ante desastre ambiental de Los Bronces: \"Hoy no saben cómo parar esto\"",
-      "time": "06:36",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "06:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras una evaluación muy reñida donde la miel fue protagonista, el participante que había regresado a...",
-      "time": "07:06",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Con un noble producto nacional como protagonista absoluto, los seis aspirantes en riesgo deberán...",
-      "time": "09:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este domingo 20 de diciembre, donde...",
-      "time": "10:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
-      "time": "11:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Los últimos platos llegan a la mesa de los chefs y sellan el destino de los aspirantes. Descubre...",
-      "time": "11:35",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Gobernador Orrego: \"No puede ocurrir que el Estado chileno esté de rodillas frente a una empresa incompetente\"",
-      "time": "12:10",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Carla Jara descubre los encantos de Pinguidahue y el Molino de Arteaga",
-      "time": "13:00",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En una reñida definición, el equipo trasandino compuesto por Larrix, Stuart y Mecha superó a la...",
-      "time": "15:28",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
-      "time": "16:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "\"Habló con la dirigencia\": el chileno al cual Gustavo Álvarez quiere para reforzar Independiente de Avellaneda",
-      "time": "16:58",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
     }
   ],
   "channel_status": [
@@ -1789,15 +1628,15 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 47,
+      "items_found": 53,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
-      "status": "ok",
+      "status": "no_schedule_found",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 29,
-      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
+      "items_found": 0,
+      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
     }
   ]
 }
