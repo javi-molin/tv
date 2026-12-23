@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:50:43.911977-03:00",
+  "updated_at": "2026-12-23T14:51:24.276529-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1198,7 +1198,7 @@
     {
       "channel": "Mega",
       "title": "Mi Humano y yo",
-      "time": "14:50",
+      "time": "14:45",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1212,13 +1212,6 @@
     {
       "channel": "Mega",
       "title": "Bajo el mismo Techo",
-      "time": "15:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
-      "title": "De Paseo",
       "time": "15:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1247,6 +1240,13 @@
     {
       "channel": "Mega",
       "title": "La Hora de Jugar",
+      "time": "15:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Viajando Ando",
       "time": "15:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1288,6 +1288,13 @@
     },
     {
       "channel": "Mega",
+      "title": "Mi Villano Favorito",
+      "time": "16:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "Plan V",
       "time": "16:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1296,6 +1303,13 @@
     {
       "channel": "Mega",
       "title": "Recorri2 Go",
+      "time": "16:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Rápidos y furiosos 4",
       "time": "16:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1316,15 +1330,8 @@
     },
     {
       "channel": "Mega",
-      "title": "Viajando Ando",
-      "time": "16:15",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "El Grinch",
-      "time": "16:30",
+      "time": "16:15",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1358,13 +1365,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Mega Humor",
-      "time": "17:00",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Meganoticias Ahora",
       "time": "17:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1379,14 +1379,14 @@
     },
     {
       "channel": "Mega",
-      "title": "Tesoros de mi barrio",
-      "time": "17:20",
+      "title": "Acceso a lo nuestro",
+      "time": "18:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
     {
       "channel": "Mega",
-      "title": "Acceso a lo nuestro",
+      "title": "Nuestras Fiestas",
       "time": "18:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1428,13 +1428,6 @@
     },
     {
       "channel": "Mega",
-      "title": "Detrás del muro - Lo Mejor",
-      "time": "18:30",
-      "source_url": "https://www.mega.cl/programacion/",
-      "summary": ""
-    },
-    {
-      "channel": "Mega",
       "title": "Familia por el Mundo",
       "time": "18:30",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1464,6 +1457,13 @@
     {
       "channel": "Mega",
       "title": "Acceso a lo nuestro",
+      "time": "19:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Detrás del muro - Lo Mejor",
       "time": "19:00",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
@@ -1535,6 +1535,13 @@
       "channel": "Mega",
       "title": "Vuelta a la manzana",
       "time": "20:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
+      "title": "Meganoticias Prime",
+      "time": "20:20",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
     },
@@ -1659,6 +1666,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "00:31",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
       "time": "01:01",
       "source_url": "https://www.tvn.cl/",
@@ -1687,14 +1701,21 @@
     },
     {
       "channel": "TVN",
-      "title": "Pronóstico del tiempo: Miércoles 23 de diciembre de 2026 | TV Tiempo",
-      "time": "01:03",
+      "title": "Ambos aseguraron que trabajaron muy bien juntos y los jueces lo confirmaron, pues la intensidad del...",
+      "time": "01:32",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "A los 96 años: Muere la leyenda del cine, Clint Eastwood",
+      "title": "Los aspirantes deberán ejecutar con precisión la técnica de este ícono de la pastelería francesa...",
+      "time": "02:42",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En la prueba por la inmunidad, los mencionados participantes conquistaron al jurado.",
       "time": "03:11",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1708,15 +1729,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacados MasterChef",
-      "time": "04:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras una intensa prueba, Rosita agradeció a los chefs por haberlos ayudado a terminar sus...",
-      "time": "05:23",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 22 de diciembre, donde...",
+      "time": "04:22",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1736,13 +1750,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Tras una intensa prueba, la participante dejó las cocinas del programa en medio de las muestras de...",
-      "time": "05:41",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
       "time": "06:02",
       "source_url": "https://www.tvn.cl/",
@@ -1752,6 +1759,13 @@
       "channel": "TVN",
       "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
       "time": "06:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Alexis Sánchez está en Chile: Anotó un gol y protagonizó tierno festejo junto a su familia",
+      "time": "06:12",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1771,22 +1785,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Expertos ante desastre ambiental de Los Bronces: \"Hoy no saben cómo parar esto\"",
-      "time": "06:36",
+      "title": "Desde el uso de ChatGPT y Gemini para ordenar ideas hasta el riesgo de confundir un plato fotogénico...",
+      "time": "07:24",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Una situación insólita se vivió en los minutos finales de la prueba de eliminación. Según dijo...",
-      "time": "09:51",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este duelo de eliminación inspirado en grandes películas, tuvieron que llevar a la cocina el...",
-      "time": "10:00",
+      "title": "Si bien Ariel no presentó su preparación, Ignacia no estuvo muy lejos y se llevó solo críticas con...",
+      "time": "09:34",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1794,20 +1801,6 @@
       "channel": "TVN",
       "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
       "time": "11:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El Grinch, una duende ayudante de Santa y el Viejito Pascuero fueron los personajes que...",
-      "time": "12:05",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante presentó un plato inspirado en \"Buscando a Nemo\" que destacó por su creatividad y...",
-      "time": "12:05",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1831,7 +1824,7 @@
       "channel": "Mega",
       "status": "ok",
       "source_url": "https://www.mega.cl/programacion/",
-      "items_found": 165,
+      "items_found": 166,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
@@ -1852,7 +1845,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 24,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
