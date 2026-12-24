@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T00:09:01.229585-03:00",
+  "updated_at": "2026-12-24T07:52:16.565127-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
-  "schedule_status": "partial",
+  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
+  "schedule_status": "ok",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
     {
@@ -23,6 +23,13 @@
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
       "time": "00:25",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Concierto Especial Navidad",
+      "time": "00:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -56,7 +63,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Concierto Especial Navidad",
+      "title": "Película: \"ELF\"",
       "time": "01:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -281,20 +288,6 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "15:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Película: \"Búsqueda Implacable 2\"",
-      "time": "15:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "15:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -308,6 +301,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "El Tiempo (Tarde)",
+      "time": "16:50",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -315,14 +315,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Belle",
+      "title": "Película: \"Búsqueda Implacable 2\"",
       "time": "17:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
+      "title": "Sábado de Películas: Belle",
       "time": "17:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1663,6 +1663,160 @@
       "time": "23:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
+      "time": "01:01",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La presión de los neumáticos, los hábitos de conducción y hasta los trayectos cortos pueden influir...",
+      "time": "01:01",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
+      "time": "01:03",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Lo que comenzó como una parada para desayunar en Pronto Copec terminó siendo una experiencia llena...",
+      "time": "01:03",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "04:10",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El más elogiado en la devolución terminó quedándose con el beneficio que lo blinda por esta semana y...",
+      "time": "04:17",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El juez dejó su personaje de Grinch por unos minutos para hablarle fuerte y claro a Santo en medio...",
+      "time": "04:22",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
+      "time": "05:24",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Simón Oliveros conoce cómo se separan los residuos en Pronto Copec",
+      "time": "05:37",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
+      "time": "06:02",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
+      "time": "06:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
+      "time": "06:15",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 23 de diciembre,...",
+      "time": "06:16",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
+      "time": "06:32",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Desde el uso de ChatGPT y Gemini para ordenar ideas hasta el riesgo de confundir un plato fotogénico...",
+      "time": "07:07",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La participante de MasterChef Chile llega al React con su propio sifón, hace el bizcocho en...",
+      "time": "07:24",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Previo a Pichilemu: Surfestival llega a Coquimbo con música, surf y cultura",
+      "time": "08:50",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La participante presentó una preparación en base a una pastelera de choclo con cerdo que maravilló...",
+      "time": "10:51",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
+      "time": "11:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Como buen brasileño, Santo incorporó uno de los frutos estrella de su país a su receta y conquistó...",
+      "time": "13:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En una reñida definición, el equipo trasandino compuesto por Larrix, Stuart y Mecha superó a la...",
+      "time": "15:28",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
+      "time": "16:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
     }
   ],
   "channel_status": [
@@ -1689,10 +1843,10 @@
     },
     {
       "channel": "TVN",
-      "status": "no_schedule_found",
+      "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 0,
-      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
+      "items_found": 22,
+      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
 }
