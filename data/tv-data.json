@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:52:16.565127-03:00",
+  "updated_at": "2026-12-24T14:38:50.550411-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1687,7 +1687,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Lo que comenzó como una parada para desayunar en Pronto Copec terminó siendo una experiencia llena...",
+      "title": "El rendimiento de tu auto: los hábitos que pueden aumentar el consumo de combustible",
       "time": "01:03",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1695,6 +1695,13 @@
     {
       "channel": "TVN",
       "title": "Destacamos en TVN",
+      "time": "04:10",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 23 de diciembre,...",
       "time": "04:10",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1715,50 +1722,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Después de disfrutar de un almuerzo en Pronto Copec, Simón Oliveros se pregunta qué sucede con los...",
-      "time": "05:24",
+      "title": "El desafío navideño dejó dos nuevos nominados a la prueba de eliminación.",
+      "time": "05:56",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Simón Oliveros conoce cómo se separan los residuos en Pronto Copec",
-      "time": "05:37",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¿Qué tienen de especial los huevos más circulares de Pronto Copec? En este nuevo capítulo, Simón...",
-      "time": "06:02",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Una parada para tomar café lleva a Simón Oliveros a descubrir que el mejor residuo es el que nunca...",
-      "time": "06:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Detrás de cada alimento rescatado hay una oportunidad de ayudar. En este tercer capítulo, Simón...",
-      "time": "06:15",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 23 de diciembre,...",
+      "title": "\"Jamás tuve tanta barba\", lanzó Yuhui al presentar su look navideño. Junto a Fran Medina, le puso...",
       "time": "06:16",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En este segundo capítulo, conoce cómo nuestros colaboradores contribuyen día a día a la meta Cero...",
-      "time": "06:32",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1766,20 +1738,6 @@
       "channel": "TVN",
       "title": "Desde el uso de ChatGPT y Gemini para ordenar ideas hasta el riesgo de confundir un plato fotogénico...",
       "time": "07:07",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La participante de MasterChef Chile llega al React con su propio sifón, hace el bizcocho en...",
-      "time": "07:24",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Previo a Pichilemu: Surfestival llega a Coquimbo con música, surf y cultura",
-      "time": "08:50",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1845,7 +1803,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
+      "items_found": 16,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
