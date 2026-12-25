@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:14:56.742954-03:00",
+  "updated_at": "2026-12-25T14:21:45.170661-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -7,15 +7,15 @@
   "schedule_items": [
     {
       "channel": "Canal 13",
-      "title": "Lugares que Hablan",
-      "time": "00:20",
+      "title": "Siempre hay un chileno",
+      "time": "00:25",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
-      "time": "00:25",
+      "title": "Lugares que hablan",
+      "time": "00:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -42,6 +42,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "El Clan",
+      "time": "01:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Vértigo",
       "time": "01:40",
       "source_url": "https://www.13.cl/programacion",
@@ -49,15 +56,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
+      "title": "Socios por Chile",
       "time": "01:45",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por Chile",
-      "time": "01:45",
+      "title": "Biografías",
+      "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -84,15 +91,22 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
+      "title": "Copa Culinaria",
       "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Lugares que hablan",
-      "time": "03:10",
+      "title": "Siempre Hay un Chileno",
+      "time": "03:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Noche",
+      "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -112,21 +126,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Copa Culinaria",
-      "time": "03:45",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "T13 en Vivo",
-      "time": "03:50",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Alfombra Roja (Lo Mejor)",
+      "title": "T13 Vivo",
       "time": "04:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -175,6 +175,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo 27 de Diciembre",
+      "time": "05:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Teletrece AM",
       "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
@@ -189,8 +196,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo 27 de Diciembre",
+      "title": "T13 en Vivo",
       "time": "06:40",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Travesia 13C: La Gracia de Viajar",
+      "time": "07:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -315,7 +329,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Copa Culinaria",
+      "title": "Recomiendo Chile",
       "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -336,6 +350,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Películas: Una Navidad con Corgi",
+      "time": "16:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -343,14 +364,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Belle",
-      "time": "17:00",
+      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
+      "time": "17:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
+      "title": "Sábado de Películas: Mientras dormías",
       "time": "17:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -364,6 +385,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Mi Pobre Angelito 2",
+      "time": "19:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Domingo de Películas: Búsqueda implacable",
       "time": "19:10",
       "source_url": "https://www.13.cl/programacion",
@@ -371,21 +399,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: 101 dálmatas",
-      "time": "19:20",
+      "title": "Sábado de Películas: Otto, el peor vecino del mundo",
+      "time": "19:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
-      "time": "21:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Películas: Una Navidad con Corgi",
       "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -407,6 +428,13 @@
     {
       "channel": "Canal 13",
       "title": "El Tiempo",
+      "time": "22:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
       "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1708,7 +1736,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
+      "title": "Ver ahora",
       "time": "04:10",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1810,7 +1838,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 61,
+      "items_found": 65,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
