@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:21:45.170661-03:00",
+  "updated_at": "2026-12-25T19:08:52.664457-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1736,13 +1736,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "04:10",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 23 de diciembre,...",
       "time": "04:10",
       "source_url": "https://www.tvn.cl/",
@@ -1845,7 +1838,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 17,
+      "items_found": 16,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
