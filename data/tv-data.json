@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:35:32.402590-03:00",
+  "updated_at": "2026-12-26T06:00:12.144089-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -14,7 +14,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Lugares que hablan",
+      "title": "Lugares que Hablan",
       "time": "00:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -37,13 +37,6 @@
       "channel": "Canal 13",
       "title": "Vértigo Extremo",
       "time": "01:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Clan",
-      "time": "01:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -98,13 +91,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre Hay un Chileno",
-      "time": "03:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
@@ -126,13 +112,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 Vivo",
-      "time": "04:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "04:30",
       "source_url": "https://www.13.cl/programacion",
@@ -142,6 +121,13 @@
       "channel": "Canal 13",
       "title": "Tu Día",
       "time": "04:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Jueves 31 de Diciembre",
+      "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -162,13 +148,6 @@
     {
       "channel": "Canal 13",
       "title": "Miércoles 30 de Diciembre",
-      "time": "05:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Viernes 25 de Diciembre",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -224,13 +203,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece AM",
-      "time": "08:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Travesia 13C: City Tour",
       "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
@@ -240,13 +212,6 @@
       "channel": "Canal 13",
       "title": "Travesia 13C: El Crucero",
       "time": "08:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Cultura AM: Maravillas del Mundo",
-      "time": "09:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -266,22 +231,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Cultura AM: Lugares que hablan",
-      "time": "11:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Mesa Central",
       "time": "12:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Películas: Milagro en la calle 34",
-      "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -303,20 +254,6 @@
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
       "time": "14:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
-      "time": "14:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo (Tarde)",
-      "time": "14:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -350,15 +287,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Películas: Una Navidad con Corgi",
-      "time": "16:15",
+      "title": "Tres Gracias",
+      "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Tres Gracias",
-      "time": "16:50",
+      "title": "Película: \"Búsqueda Implacable 2\"",
+      "time": "17:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -379,13 +316,13 @@
     {
       "channel": "Canal 13",
       "title": "Alfombra Roja",
-      "time": "19:00",
+      "time": "18:10",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Mi Pobre Angelito 2",
+      "title": "Alfombra Roja",
       "time": "19:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -401,6 +338,13 @@
       "channel": "Canal 13",
       "title": "Sábado de Películas: Otto, el peor vecino del mundo",
       "time": "19:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "¡Qué Dice Chile!",
+      "time": "19:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -436,13 +380,6 @@
       "channel": "Canal 13",
       "title": "Teletrece Central",
       "time": "22:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo",
-      "time": "22:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1831,7 +1768,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 65,
+      "items_found": 56,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
