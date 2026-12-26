@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:03:32.328730-03:00",
+  "updated_at": "2026-12-26T20:34:50.303437-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -50,7 +50,7 @@
     {
       "channel": "Canal 13",
       "title": "Socios por Chile",
-      "time": "01:45",
+      "time": "01:55",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -78,13 +78,6 @@
     {
       "channel": "Canal 13",
       "title": "Only Comparini",
-      "time": "02:50",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Copa Culinaria",
       "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -231,7 +224,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Mesa Central",
+      "title": "Cultura AM: Maravillas del Mundo",
       "time": "12:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -287,6 +280,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Domingo de Películas: Shangai Kid",
+      "time": "16:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -296,13 +296,6 @@
       "channel": "Canal 13",
       "title": "Película: \"Búsqueda Implacable 2\"",
       "time": "17:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Domingo de Películas: Éxodo: Dioses y reyes",
-      "time": "17:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -322,15 +315,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Alfombra Roja",
-      "time": "19:00",
+      "title": "Domingo de Películas: Shangai Kid",
+      "time": "18:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Búsqueda implacable",
-      "time": "19:10",
+      "title": "Alfombra Roja",
+      "time": "19:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1666,7 +1659,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Pronóstico del tiempo: Sábado 26 de diciembre de 2026 | TV Tiempo",
+      "title": "Solo un predio sigue bajo restricción: Gobierno levanta prohibición de venta de lechugas tras derrames en río Mapocho",
       "time": "03:11",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1768,7 +1761,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 56,
+      "items_found": 55,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
