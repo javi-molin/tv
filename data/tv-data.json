@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:38:07.772679-03:00",
+  "updated_at": "2026-12-26T17:03:32.328730-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1666,8 +1666,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Conoce la programación especial de TVN para esta Navidad",
-      "time": "03:19",
+      "title": "Pronóstico del tiempo: Sábado 26 de diciembre de 2026 | TV Tiempo",
+      "time": "03:11",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
