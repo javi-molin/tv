@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:49:12.043987-03:00",
+  "updated_at": "2026-12-27T07:02:46.380040-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -9,13 +9,6 @@
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
       "time": "00:25",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Lugares que Hablan",
-      "time": "00:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -56,13 +49,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Biografías",
-      "time": "02:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
@@ -72,13 +58,6 @@
       "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "02:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Only Comparini",
-      "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -100,6 +79,13 @@
       "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "03:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "El Tiempo",
+      "time": "04:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -147,6 +133,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Viernes 1 de Enero",
+      "time": "05:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Domingo 27 de Diciembre",
       "time": "05:20",
       "source_url": "https://www.13.cl/programacion",
@@ -161,22 +154,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado 26 de Diciembre",
-      "time": "06:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "T13 en Vivo",
       "time": "06:40",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Travesia 13C: La Gracia de Viajar",
-      "time": "07:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -197,13 +176,6 @@
     {
       "channel": "Canal 13",
       "title": "Travesia 13C: City Tour",
-      "time": "08:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Travesia 13C: El Crucero",
       "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -231,7 +203,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 Finde",
+      "title": "Teletrece AM",
       "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -246,21 +218,7 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "14:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Recomiendo Chile",
-      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -301,13 +259,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Mientras dormías",
-      "time": "17:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Alfombra Roja",
       "time": "18:10",
       "source_url": "https://www.13.cl/programacion",
@@ -329,13 +280,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Otto, el peor vecino del mundo",
-      "time": "19:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "¡Qué Dice Chile!",
       "time": "19:30",
       "source_url": "https://www.13.cl/programacion",
@@ -350,22 +294,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "¡Qué Dice Chile!",
+      "title": "Teletrece Tarde",
       "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Central",
-      "time": "22:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo",
-      "time": "22:20",
+      "title": "¡Qué Dice Chile!",
+      "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1775,7 +1712,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 55,
+      "items_found": 46,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
