@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:54:11.755136-03:00",
+  "updated_at": "2026-12-27T18:22:18.382091-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1596,13 +1596,6 @@
     },
     {
       "channel": "TVN",
-      "title": "Solo un predio sigue bajo restricción: Gobierno levanta prohibición de venta de lechugas tras derrames en río Mapocho",
-      "time": "03:11",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Ver ahora",
       "time": "03:11",
       "source_url": "https://www.tvn.cl/",
@@ -1719,7 +1712,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 18,
+      "items_found": 17,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
