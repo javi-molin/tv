@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T22:35:52.725518-03:00",
+  "updated_at": "2026-12-28T05:49:47.741524-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
-  "schedule_status": "partial",
+  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
+  "schedule_status": "ok",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por el Mundo",
-      "time": "00:40",
+      "title": "Lugares que Hablan",
+      "time": "00:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -42,8 +42,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Socios por Chile",
-      "time": "01:55",
+      "title": "Biografías",
+      "time": "02:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -58,6 +58,13 @@
       "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "02:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Only Comparini",
+      "time": "03:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -140,13 +147,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo 27 de Diciembre",
-      "time": "05:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Teletrece AM",
       "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
@@ -154,15 +154,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 en Vivo",
-      "time": "06:40",
+      "title": "Sábado 2 de Enero",
+      "time": "06:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
       "title": "Travesia 13C: La Gracia de Viajar",
-      "time": "07:10",
+      "time": "07:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -175,29 +175,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Travesia 13C: City Tour",
+      "title": "Travesia 13C: El Crucero",
       "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Santa Misa",
-      "time": "09:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece a la Hora",
-      "time": "10:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Cultura AM: Maravillas del Mundo",
-      "time": "12:30",
+      "title": "T13 Finde",
+      "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -218,7 +204,14 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:30",
+      "time": "14:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Recomiendo Chile",
+      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -238,13 +231,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Shangai Kid",
-      "time": "16:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -259,6 +245,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Sábado de Películas: Mientras dormías",
+      "time": "17:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Alfombra Roja",
       "time": "18:10",
       "source_url": "https://www.13.cl/programacion",
@@ -266,15 +259,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Domingo de Películas: Shangai Kid",
-      "time": "18:30",
+      "title": "Alfombra Roja",
+      "time": "19:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Alfombra Roja",
-      "time": "19:00",
+      "title": "Sábado de Películas: Otto, el peor vecino del mundo",
+      "time": "19:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -303,6 +296,20 @@
       "channel": "Canal 13",
       "title": "¡Qué Dice Chile!",
       "time": "21:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
+      "time": "22:10",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "El Tiempo",
+      "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1565,6 +1572,139 @@
       "time": "23:30",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
+      "time": "01:01",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La presión de los neumáticos, los hábitos de conducción y hasta los trayectos cortos pueden influir...",
+      "time": "01:01",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
+      "time": "01:03",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El rendimiento de tu auto: los hábitos que pueden aumentar el consumo de combustible",
+      "time": "01:03",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "“El responsable de esta crisis es Anglo American”: Presidente Kast se refiere a la emergencia ambiental por derrames de Los Bronces",
+      "time": "03:11",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este domingo 27 de diciembre, donde...",
+      "time": "03:21",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En la prueba con ajo negro, Catalina y Ariel fueron los primeros en presentar sus platos. Aunque...",
+      "time": "04:10",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El juez dejó su personaje de Grinch por unos minutos para hablarle fuerte y claro a Santo en medio...",
+      "time": "04:17",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La aspirante sorprendió a los chefs con los sabores y la sazón de una receta traída de sus raíces....",
+      "time": "04:34",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El desafío navideño dejó dos nuevos nominados a la prueba de eliminación.",
+      "time": "05:56",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "\"Jamás tuve tanta barba\", lanzó Yuhui al presentar su look navideño. Junto a Fran Medina, le puso...",
+      "time": "06:16",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "06:32",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La aspirante presentó su propuesta titulada “Rocío del huerto al mar”, marcada por un cambio de...",
+      "time": "06:43",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "08:35",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "La participante presentó una preparación en base a una pastelera de choclo con cerdo que maravilló...",
+      "time": "10:51",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
+      "time": "11:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Como buen brasileño, Santo incorporó uno de los frutos estrella de su país a su receta y conquistó...",
+      "time": "13:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En una reñida definición, el equipo trasandino compuesto por Larrix, Stuart y Mecha superó a la...",
+      "time": "15:28",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Kaiser, El Menor y Teorema sumaron su segunda victoria de la noche y aseguraron un lugar en la fase...",
+      "time": "16:29",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
     }
   ],
   "channel_status": [
@@ -1586,15 +1726,15 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 46,
+      "items_found": 47,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
-      "status": "no_schedule_found",
+      "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 0,
-      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
+      "items_found": 19,
+      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
 }
