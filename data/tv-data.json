@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T16:57:24.791058-03:00",
+  "updated_at": "2026-12-28T23:53:27.365566-03:00",
   "timezone": "America/Santiago",
-  "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
-  "schedule_status": "ok",
+  "status": "Actualización ejecutada: 3 de 4 canales con datos detectados.",
+  "schedule_status": "partial",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
     {
@@ -1628,160 +1628,6 @@
       "time": "23:59",
       "source_url": "https://www.mega.cl/programacion/",
       "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "00:37",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Con el uso y el paso del tiempo, los inyectores del motor pueden acumular depósitos que afectan su...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La presión de los neumáticos, los hábitos de conducción y hasta los trayectos cortos pueden influir...",
-      "time": "01:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Desde su llegada por mar hasta su distribución en las estaciones de servicio, el combustible Copec...",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El rendimiento de tu auto: los hábitos que pueden aumentar el consumo de combustible",
-      "time": "01:03",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Al inicio del react de este domingo, Yuhui explicó que por motivos de salud Fran no podía...",
-      "time": "03:21",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En la prueba con ajo negro, Catalina y Ariel fueron los primeros en presentar sus platos. Aunque...",
-      "time": "04:10",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante sorprendió a los chefs con los sabores y la sazón de una receta traída de sus raíces....",
-      "time": "04:34",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Andrés Cid, más conocido como Perfecto Bundy, fue uno de los participantes más recordados de la...",
-      "time": "05:44",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "El desafío navideño dejó dos nuevos nominados a la prueba de eliminación.",
-      "time": "05:56",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Destacamos en TVN",
-      "time": "06:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Yuhui Lee y Bundy reaccionan al capítulo de MasterChef de este domingo 27 de diciembre, donde...",
-      "time": "06:32",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La aspirante presentó su propuesta titulada “Rocío del huerto al mar”, marcada por un cambio de...",
-      "time": "06:43",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¿Por qué no hay que vestirse de blanco para Año Nuevo? La advertencia de Ángeles Lasso",
-      "time": "07:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "“El responsable de esta crisis es Anglo American”: Presidente Kast se refiere a la emergencia ambiental por derrames de Los Bronces",
-      "time": "08:35",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Por primera vez, el cantante realiza junto a otros artistas una nueva versión de una canción de su...",
-      "time": "08:45",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En un intenso cruce marcado por el factor del público local, el equipo compuesto por Kaiser, El...",
-      "time": "11:29",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Este martes, la alcaldesa de La Serena, Daniela Norambuena, entregó la lista completa de los...",
-      "time": "12:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "\"Por suerte se pudo dar\": Matías Catalán llegó a Chile para convertirse en el segundo refuerzo de Colo Colo 2027",
-      "time": "13:01",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Un verdadero duelo de leyendas: Kaiser y Nitro nos regalaron un batallón en FMS Chile",
-      "time": "14:48",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Luego de que un cambio de última hora le jugara una mala pasada con el sabor de su preparación, la...",
-      "time": "14:49",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "En una reñida definición, el equipo trasandino compuesto por Larrix, Stuart y Mecha superó a la...",
-      "time": "15:28",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
     }
   ],
   "channel_status": [
@@ -1808,10 +1654,10 @@
     },
     {
       "channel": "TVN",
-      "status": "ok",
+      "status": "no_schedule_found",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
-      "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
+      "items_found": 0,
+      "message": "La página se pudo consultar, pero no se detectó una parrilla interpretable."
     }
   ]
 }
