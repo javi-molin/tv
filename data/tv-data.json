@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:07:44.644706-03:00",
+  "updated_at": "2026-12-30T12:30:09.229116-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1708,43 +1708,50 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
+      "title": "Con Rosita, la inmune de la semana, armando las duplas, los aspirantes recibieron la visita del...",
+      "time": "01:48",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Los platos de ambos aspirantes fueron los peores en la prueba de nominación ya que no lograron la...",
+      "time": "02:08",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Los siete aspirantes buscan esquivar el delantal negro en esta difícil prueba de nominación donde...",
+      "time": "02:09",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 29 de diciembre, donde...",
       "time": "02:23",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "La ansiedad de una eliminación tan brusca quebró a los participantes en plena deliberación, pero...",
-      "time": "02:38",
+      "title": "La dupla usó su beneficio Itaú para sumar al chef francés y al bartender invitado durante cinco...",
+      "time": "03:09",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Su mousse \"La once en calma\" fue notablemente elogiado por los jueces, quienes no dudaron en...",
-      "time": "03:29",
+      "title": "Por otra parte, Cata no logró la mejor versión de su plato y entró en zona de peligro en esta prueba...",
+      "time": "03:42",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Aunque destacaron por su buen trabajo en equipo y confianza durante la prueba, los chefs...",
-      "time": "03:31",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Buscando lograr una mejor textura, la dupla decidió no lavar el alga y pagó caro el error en la...",
-      "time": "03:33",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Mientras los aspirantes cocinaban en la prueba de nominación, los jueces jugaron a la ruleta y...",
-      "time": "03:37",
+      "title": "Se viene el Año Nuevo: Mira los fuegos artificiales a través de TVN",
+      "time": "04:23",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1757,22 +1764,8 @@
     },
     {
       "channel": "TVN",
-      "title": "Los chefs les jugaron una broma pesada a los aspirantes y las tres duplas elegidas como los peores...",
-      "time": "05:54",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras armar parejas al azar para cocinar con la caja misteriosa, los jueces sorprendieron al revelar...",
-      "time": "06:04",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "¡Ahora Caigo! - Martes 29 de diciembre de 2026",
-      "time": "07:19",
+      "title": "Junto a Salmones Chile, el capítulo arrancó con una prueba rápida de infarto donde el reloj no...",
+      "time": "05:04",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1785,14 +1778,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Los siete aspirantes buscan esquivar el delantal negro en esta difícil prueba de nominación donde...",
-      "time": "08:11",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Por otra parte, Cata no logró la mejor versión de su plato y entró en zona de peligro en esta prueba...",
+      "title": "Siete aspirantes deben enfrentar el reto de mezclar dos culturas culinarias y los sabores de sus...",
       "time": "08:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1813,13 +1799,6 @@
     },
     {
       "channel": "TVN",
-      "title": "El alto nivel del mousse presentado por Rosita encandiló a los jueces, pero en especial al chef...",
-      "time": "09:28",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
       "title": "Una batalla histórica que llega tras un Mundial en el que Kaiser fue capitán de la selección chilena...",
       "time": "12:28",
       "source_url": "https://www.tvn.cl/",
@@ -1834,7 +1813,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 29 de diciembre, donde...",
+      "title": "Tras evaluar en silencio, los jueces enviaron a Nattida a la zona de riesgo porque siguió cocinando...",
       "time": "13:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1894,7 +1873,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 27,
+      "items_found": 24,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
