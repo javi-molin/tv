@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:43:44.980719-03:00",
+  "updated_at": "2026-12-29T21:24:27.533775-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1393,6 +1393,13 @@
     },
     {
       "channel": "Mega",
+      "title": "Acceso a lo nuestro",
+      "time": "18:00",
+      "source_url": "https://www.mega.cl/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Mega",
       "title": "No me olvides",
       "time": "18:00",
       "source_url": "https://www.mega.cl/programacion/",
@@ -1715,6 +1722,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "02:23",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "La ansiedad de una eliminación tan brusca quebró a los participantes en plena deliberación, pero...",
       "time": "02:38",
       "source_url": "https://www.tvn.cl/",
@@ -1764,7 +1778,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Matías Catalán se convierte en el segundo refuerzo de Colo Colo",
+      "title": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\"",
       "time": "07:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1794,13 +1808,6 @@
       "channel": "TVN",
       "title": "El alto nivel del mousse presentado por Rosita encandiló a los jueces, pero en especial al chef...",
       "time": "09:28",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Polémica por vestirse de blanco en año nuevo: ¿llama a la muerte o protege?",
-      "time": "10:31",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1852,7 +1859,7 @@
       "channel": "Mega",
       "status": "ok",
       "source_url": "https://www.mega.cl/programacion/",
-      "items_found": 174,
+      "items_found": 175,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
