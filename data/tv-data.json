@@ -1,17 +1,10 @@
 {
-  "updated_at": "2026-12-29T21:24:27.533775-03:00",
+  "updated_at": "2026-12-30T04:07:44.644706-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
-    {
-      "channel": "Canal 13",
-      "title": "Siempre hay un chileno",
-      "time": "00:25",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
     {
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
@@ -28,7 +21,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Siempre Hay un Chileno de Selección",
+      "title": "Vértigo Extremo",
       "time": "01:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -57,13 +50,6 @@
     {
       "channel": "Canal 13",
       "title": "Tres Gracias",
-      "time": "02:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Tres Gracias",
       "time": "02:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -77,14 +63,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Noche",
-      "time": "03:00",
+      "title": "Milf",
+      "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Milf",
+      "title": "Teletrece Noche",
       "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -119,7 +105,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Martes 29 de Diciembre",
+      "title": "Lunes 4 de Enero",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1757,8 +1743,15 @@
     },
     {
       "channel": "TVN",
-      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este lunes 28 de diciembre, donde...",
+      "title": "Mientras los aspirantes cocinaban en la prueba de nominación, los jueces jugaron a la ruleta y...",
       "time": "03:37",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "El plato de Sebastián provocó una tos incontrolable en Yann y el sufrimiento de Juanma.",
+      "time": "04:24",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1778,7 +1771,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\"",
+      "title": "¡Ahora Caigo! - Martes 29 de diciembre de 2026",
       "time": "07:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1787,6 +1780,20 @@
       "channel": "TVN",
       "title": "Martes 29 de diciembre de 2026",
       "time": "07:41",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Los siete aspirantes buscan esquivar el delantal negro en esta difícil prueba de nominación donde...",
+      "time": "08:11",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Por otra parte, Cata no logró la mejor versión de su plato y entró en zona de peligro en esta prueba...",
+      "time": "08:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1822,6 +1829,13 @@
       "channel": "TVN",
       "title": "Este martes, la alcaldesa de La Serena, Daniela Norambuena, entregó la lista completa de los...",
       "time": "12:53",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este martes 29 de diciembre, donde...",
+      "time": "13:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1873,14 +1887,14 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 55,
+      "items_found": 53,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 23,
+      "items_found": 27,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
