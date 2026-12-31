@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:48:40.444285-03:00",
+  "updated_at": "2026-12-31T20:25:57.396873-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1820,6 +1820,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "03:25",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "Destacamos en TVN",
       "time": "03:36",
       "source_url": "https://www.tvn.cl/",
@@ -1843,13 +1850,6 @@
       "channel": "TVN",
       "title": "En medio del estrés por el banquete de Año Nuevo, los chefs visitaron a algunas duplas para...",
       "time": "04:04",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Alexis Sánchez rescinde contrato con Montréal y se acerca a la U",
-      "time": "04:22",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
