@@ -1,10 +1,17 @@
 {
-  "updated_at": "2026-12-31T06:48:14.819020-03:00",
+  "updated_at": "2026-12-31T14:48:40.444285-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
+    {
+      "channel": "Canal 13",
+      "title": "Especial Año Nuevo",
+      "time": "00:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
     {
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
@@ -37,6 +44,13 @@
       "channel": "Canal 13",
       "title": "Vértigo Extremo",
       "time": "01:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Especial de Humor",
+      "time": "01:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -84,6 +98,13 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Película: Mi abuelo es un peligro",
+      "time": "03:05",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
@@ -91,7 +112,7 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece Central",
+      "title": "Lugares que Hablan",
       "time": "04:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -120,7 +141,7 @@
     {
       "channel": "Canal 13",
       "title": "Viernes 1 de Enero",
-      "time": "05:00",
+      "time": "05:05",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -128,6 +149,13 @@
       "channel": "Canal 13",
       "title": "Domingo 3 de Enero",
       "time": "05:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "T13 Vivo",
+      "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -169,7 +197,21 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece AM",
+      "time": "07:15",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece AM",
       "time": "07:50",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Travesia 13C",
+      "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -189,8 +231,22 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Cultura AM: Maravillas del Mundo",
+      "time": "09:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Santa Misa",
       "time": "09:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Cultura AM: Lugares que hablan",
+      "time": "11:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -203,14 +259,14 @@
     },
     {
       "channel": "Canal 13",
-      "title": "T13 Finde",
+      "title": "Cultura AM: Lugares que hablan",
       "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Teletrece AM",
+      "title": "T13 Finde",
       "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -225,7 +281,14 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "14:00",
+      "time": "14:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "El Tiempo (Tarde)",
+      "time": "14:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -233,13 +296,6 @@
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
       "time": "14:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Recomiendo Chile",
-      "time": "15:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -280,6 +336,20 @@
     },
     {
       "channel": "Canal 13",
+      "title": "Película: Fukushima: Amenaza nuclear",
+      "time": "16:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Sábado de Películas: Abre tus alas",
+      "time": "16:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
       "source_url": "https://www.13.cl/programacion",
@@ -287,15 +357,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Mientras dormías",
-      "time": "17:15",
+      "title": "Película: \"Búsqueda Implacable 3\"",
+      "time": "17:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
     {
       "channel": "Canal 13",
-      "title": "Película: \"Búsqueda Implacable 3\"",
-      "time": "17:30",
+      "title": "Sábado de Películas: Mi fiel amigo, una aventura inolvidable",
+      "time": "18:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -315,8 +385,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Sábado de Películas: Otto, el peor vecino del mundo",
-      "time": "19:15",
+      "title": "Película: 2012",
+      "time": "19:05",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -330,13 +400,6 @@
     {
       "channel": "Canal 13",
       "title": "Lugares que Hablan",
-      "time": "21:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -372,6 +435,13 @@
     {
       "channel": "Canal 13",
       "title": "El Tiempo",
+      "time": "22:20",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
       "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -449,6 +519,13 @@
     {
       "channel": "Chilevisión",
       "title": "Gran Hermano Chile",
+      "time": "22:30",
+      "source_url": "https://www.chilevision.cl/page/programacion/",
+      "summary": ""
+    },
+    {
+      "channel": "Chilevisión",
+      "title": "La Divina Comida",
       "time": "22:30",
       "source_url": "https://www.chilevision.cl/page/programacion/",
       "summary": ""
@@ -1722,36 +1799,22 @@
     },
     {
       "channel": "TVN",
-      "title": "Los platos de ambos aspirantes fueron los peores en la prueba de nominación ya que no lograron la...",
-      "time": "02:08",
+      "title": "La dupla dejó la vara altísima desde el primer turno con unas verduras salteadas y glaseadas en su...",
+      "time": "02:28",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Los siete aspirantes buscan esquivar el delantal negro en esta difícil prueba de nominación donde...",
-      "time": "02:09",
+      "title": "Ni la buena salsa ni la ensalada alcanzaron para maquillar los errores de cocción en su banquete de...",
+      "time": "02:59",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "Una prueba de comida fusión definió a los dos nuevos nominados, luego de una jornada que comenzó con...",
-      "time": "02:23",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "La dupla usó su beneficio Itaú para sumar al chef francés y al bartender invitado durante cinco...",
-      "time": "03:09",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Pronóstico del tiempo: Jueves 31 de diciembre de 2026 | TV Tiempo",
-      "time": "03:25",
+      "title": "La prueba de nominación consistente en la preparación de postres para la cena de Año Nuevo dejó a...",
+      "time": "03:06",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1764,15 +1827,36 @@
     },
     {
       "channel": "TVN",
-      "title": "Por otra parte, Cata no logró la mejor versión de su plato y entró en zona de peligro en esta prueba...",
-      "time": "03:42",
+      "title": "Yuhui Lee y Fran Medina reaccionan al capítulo de MasterChef de este miércoles 30 de diciembre,...",
+      "time": "03:36",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
     {
       "channel": "TVN",
-      "title": "El plato de Sebastián provocó una tos incontrolable en Yann y el sufrimiento de Juanma.",
-      "time": "04:24",
+      "title": "Luego de un banquete de Año Nuevo con altos y bajos, Cynthia-Don Jona y Fefa-Ariel aseguraron su...",
+      "time": "04:00",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "En medio del estrés por el banquete de Año Nuevo, los chefs visitaron a algunas duplas para...",
+      "time": "04:04",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Alexis Sánchez rescinde contrato con Montréal y se acerca a la U",
+      "time": "04:22",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Los jueces asignaron el ingrediente para cada aspirante según el sabor de la botella sacada de una...",
+      "time": "04:36",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1780,13 +1864,6 @@
       "channel": "TVN",
       "title": "Martes 29 de diciembre de 2026",
       "time": "07:41",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Siete aspirantes deben enfrentar el reto de mezclar dos culturas culinarias y los sabores de sus...",
-      "time": "08:19",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1808,13 +1885,6 @@
       "channel": "TVN",
       "title": "Este martes, la alcaldesa de La Serena, Daniela Norambuena, entregó la lista completa de los...",
       "time": "12:53",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Tras evaluar en silencio, los jueces enviaron a Nattida a la zona de riesgo porque siguió cocinando...",
-      "time": "13:17",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1859,21 +1929,21 @@
       "channel": "Chilevisión",
       "status": "ok",
       "source_url": "https://www.chilevision.cl/page/programacion/",
-      "items_found": 11,
+      "items_found": 12,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     },
     {
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 55,
+      "items_found": 65,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 22,
+      "items_found": 21,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
