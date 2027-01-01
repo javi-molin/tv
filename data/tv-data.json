@@ -1,17 +1,10 @@
 {
-  "updated_at": "2026-12-31T20:25:57.396873-03:00",
+  "updated_at": "2027-01-01T00:58:16.152986-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
   "schedule_note": "Los horarios detectados provienen de páginas oficiales. Un canal sin datos interpretables se informa como tal; no se completan horarios con datos inventados.",
   "schedule_items": [
-    {
-      "channel": "Canal 13",
-      "title": "Especial Año Nuevo",
-      "time": "00:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
     {
       "channel": "Canal 13",
       "title": "Siempre hay un chileno",
@@ -49,8 +42,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Especial de Humor",
-      "time": "01:30",
+      "title": "Vértigo",
+      "time": "01:40",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -98,8 +91,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Película: Mi abuelo es un peligro",
-      "time": "03:05",
+      "title": "Milf",
+      "time": "03:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -119,8 +112,15 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Jueves 31 de Diciembre",
-      "time": "05:00",
+      "title": "Teletrece Noche",
+      "time": "04:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Tu Día",
+      "time": "04:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -134,6 +134,13 @@
     {
       "channel": "Canal 13",
       "title": "Martes 5 de Enero",
+      "time": "05:00",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Miércoles 6 de Enero",
       "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -302,20 +309,6 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Tarde",
-      "time": "15:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo (Tarde)",
-      "time": "15:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
       "time": "15:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -357,13 +350,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Película: \"Búsqueda Implacable 3\"",
-      "time": "17:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Sábado de Películas: Mi fiel amigo, una aventura inolvidable",
       "time": "18:00",
       "source_url": "https://www.13.cl/programacion",
@@ -392,13 +378,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Alfombra Roja",
-      "time": "19:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Lugares que Hablan",
       "time": "21:00",
       "source_url": "https://www.13.cl/programacion",
@@ -414,21 +393,7 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Central",
-      "time": "22:05",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Central",
       "time": "22:10",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo",
-      "time": "22:15",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -1936,7 +1901,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 65,
+      "items_found": 60,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
