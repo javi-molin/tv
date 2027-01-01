@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:35:46.205304-03:00",
+  "updated_at": "2027-01-01T17:27:16.087340-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1764,6 +1764,13 @@
     },
     {
       "channel": "TVN",
+      "title": "Ver ahora",
+      "time": "02:04",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
       "title": "La dupla dejó la vara altísima desde el primer turno con unas verduras salteadas y glaseadas en su...",
       "time": "02:28",
       "source_url": "https://www.tvn.cl/",
@@ -1780,13 +1787,6 @@
       "channel": "TVN",
       "title": "La prueba de nominación consistente en la preparación de postres para la cena de Año Nuevo dejó a...",
       "time": "03:06",
-      "source_url": "https://www.tvn.cl/",
-      "summary": ""
-    },
-    {
-      "channel": "TVN",
-      "title": "Ver ahora",
-      "time": "03:25",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
