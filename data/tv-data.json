@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:32:43.383188-03:00",
+  "updated_at": "2027-01-02T05:24:17.549898-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -105,13 +105,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Lugares que Hablan",
-      "time": "04:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Teletrece Noche",
       "time": "04:30",
       "source_url": "https://www.13.cl/programacion",
@@ -121,6 +114,13 @@
       "channel": "Canal 13",
       "title": "Tu Día",
       "time": "04:30",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Jueves 7 de Enero",
+      "time": "05:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -147,22 +147,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Viernes 1 de Enero",
-      "time": "05:05",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Domingo 3 de Enero",
       "time": "05:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "T13 Vivo",
-      "time": "06:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -204,21 +190,7 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece AM",
-      "time": "07:15",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece AM",
       "time": "07:50",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Travesia 13C",
-      "time": "08:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -238,13 +210,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Cultura AM: Maravillas del Mundo",
-      "time": "09:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Santa Misa",
       "time": "09:00",
       "source_url": "https://www.13.cl/programacion",
@@ -252,22 +217,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Cultura AM: Lugares que hablan",
-      "time": "11:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Teletrece a la Hora",
       "time": "12:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Cultura AM: Lugares que hablan",
-      "time": "13:00",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -282,20 +233,6 @@
       "channel": "Canal 13",
       "title": "Tu Día",
       "time": "13:00",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Tarde",
-      "time": "14:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "El Tiempo (Tarde)",
-      "time": "14:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -329,13 +266,6 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Película: Fukushima: Amenaza nuclear",
-      "time": "16:30",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
       "title": "Sábado de Películas: Abre tus alas",
       "time": "16:30",
       "source_url": "https://www.13.cl/programacion",
@@ -345,6 +275,13 @@
       "channel": "Canal 13",
       "title": "Tres Gracias",
       "time": "16:50",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Película: \"Búsqueda Implacable 3\"",
+      "time": "17:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -371,8 +308,8 @@
     },
     {
       "channel": "Canal 13",
-      "title": "Película: 2012",
-      "time": "19:05",
+      "title": "Alfombra Roja",
+      "time": "19:30",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
     },
@@ -393,6 +330,13 @@
     {
       "channel": "Canal 13",
       "title": "Teletrece Central",
+      "time": "22:05",
+      "source_url": "https://www.13.cl/programacion",
+      "summary": ""
+    },
+    {
+      "channel": "Canal 13",
+      "title": "Teletrece Central",
       "time": "22:10",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -400,13 +344,6 @@
     {
       "channel": "Canal 13",
       "title": "El Tiempo",
-      "time": "22:20",
-      "source_url": "https://www.13.cl/programacion",
-      "summary": ""
-    },
-    {
-      "channel": "Canal 13",
-      "title": "Teletrece Central",
       "time": "22:20",
       "source_url": "https://www.13.cl/programacion",
       "summary": ""
@@ -1908,7 +1845,7 @@
       "channel": "Canal 13",
       "status": "ok",
       "source_url": "https://www.13.cl/sites/default/files/tools/epg-canal13.json",
-      "items_found": 60,
+      "items_found": 51,
       "message": "Datos obtenidos de fuentes oficiales."
     },
     {
