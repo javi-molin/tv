@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:27:16.087340-03:00",
+  "updated_at": "2027-01-01T22:32:43.383188-03:00",
   "timezone": "America/Santiago",
   "status": "Actualización ejecutada: 4 de 4 canales con datos detectados.",
   "schedule_status": "ok",
@@ -1764,7 +1764,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Ver ahora",
+      "title": "MasterChef Chile cierra el 2026 dejando en la cima del rating a TVN",
       "time": "02:04",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1773,6 +1773,13 @@
       "channel": "TVN",
       "title": "La dupla dejó la vara altísima desde el primer turno con unas verduras salteadas y glaseadas en su...",
       "time": "02:28",
+      "source_url": "https://www.tvn.cl/",
+      "summary": ""
+    },
+    {
+      "channel": "TVN",
+      "title": "Destacamos en TVN",
+      "time": "02:47",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
     },
@@ -1792,7 +1799,7 @@
     },
     {
       "channel": "TVN",
-      "title": "Destacamos en TVN",
+      "title": "Ver ahora",
       "time": "03:36",
       "source_url": "https://www.tvn.cl/",
       "summary": ""
@@ -1908,7 +1915,7 @@
       "channel": "TVN",
       "status": "ok",
       "source_url": "https://www.tvn.cl/",
-      "items_found": 21,
+      "items_found": 22,
       "message": "Se detectaron horarios; revisar la parrilla si el sitio cambió su estructura."
     }
   ]
